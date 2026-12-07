@@ -64,6 +64,10 @@ for (const [area,category,entries] of planIdeas) {
   }
 }
 
+for (const [name,venue] of Object.entries(breakfastVenues)) {
+  register(name,"Food & drink",venue.area,"Breakfast research",venue.url,venue.detail);
+}
+
 const storageKey = "tokyo-winter-planner-2026-v1";
 const starters = Object.fromEntries(starterDays.map(day => [day.date, day.items.map(
   ([time,name,type,status,note,map,url], index) => ({
@@ -108,6 +112,7 @@ function loadPlan() {
 const state = loadPlan();
 let date = starterDays.some(day => day.date === state.date) ? state.date : starterDays[0].date;
 let editing;
+let editorURL;
 let toastTimer;
 function save() {
   state.date = date;
@@ -157,7 +162,7 @@ function renderTimeline() {
   $("day-summary").textContent = day.summary;
   $("notes").value = state.notes?.[date] ?? "";
   const items = chronological(state.items[date]);
-  $("timeline").innerHTML = items.map(item => {
+  const stops = items.map(item => {
     const place = places.get(keyName(item.name));
     const official = officialPlaceLinks[item.name];
     const detail = item.url ? redirectedDetailLinks[item.url] || item.url : "";
@@ -185,6 +190,30 @@ function renderTimeline() {
       ${anchor(destinationLink(item,place),route ? "Open directions" : "Search Maps")}
       ${links.join("")}</div></div></article>`;
   }).join("") || '<p class="empty">No stops yet. Add a saved place or create your own.</p>';
+  $("timeline").innerHTML = breakfastPanel(date,items) + stops;
+}
+function breakfastPanel(dayDate,items) {
+  const choices = breakfastByDate[dayDate] ?? [];
+  if (!choices.length) return "";
+  const onDay = new Set(items.map(item => keyName(item.name)));
+  const cards = choices.map(([name,timing]) => {
+    const venue = breakfastVenues[name];
+    const pickUpAhead = dayDate === "2027-01-01" && name === "Kimuraya Sohonten Ginza";
+    const added = pickUpAhead ? state.items["2026-12-30"].some(item => keyName(item.name) === keyName(name)) :
+      onDay.has(keyName(name));
+    const buttonText = pickUpAhead ? "Add Dec 30 pickup" : "Add option";
+    return `<article class="breakfast-card">
+      <p class="breakfast-style">${escapeHTML(venue.style)} · ${escapeHTML(venue.area)}</p>
+      <h4>${escapeHTML(name)}</h4>
+      <p>${escapeHTML(venue.detail)}</p>
+      <p class="breakfast-timing">${escapeHTML(timing)}</p>
+      <div class="place-meta">
+        <button type="button" class="add-place" data-breakfast="${escapeHTML(name)}" ${added ? "disabled" : ""}>${added ? "Added" : buttonText}</button>
+        ${anchor(mapURL(venue.map),"Search Maps")}
+        ${anchor(venue.url,"Menu or hours")}
+      </div></article>`;
+  }).join("");
+  return `<section class="breakfast" aria-label="Breakfast ideas"><h3>Breakfast ideas</h3><div class="breakfast-grid">${cards}</div></section>`;
 }
 function renderPlaces() {
   const day = starterDays.find(entry => entry.date === date);
@@ -230,7 +259,7 @@ const form = $("stop-form");
 const field = name => form.elements.namedItem(name);
 const options = values => values.map(value => `<option>${escapeHTML(value)}</option>`).join("");
 $("category").insertAdjacentHTML("beforeend",options(categories));
-$("source").insertAdjacentHTML("beforeend",options([...Object.keys(mapLists),"TikTok","Trip outline"]));
+$("source").insertAdjacentHTML("beforeend",options([...Object.keys(mapLists),"TikTok","Trip outline","Breakfast research"]));
 field("type").innerHTML = options(categories);
 field("status").innerHTML = options(statuses);
 field("date").innerHTML = starterDays.map(day =>
@@ -244,6 +273,7 @@ function toggleRouteFields() {
 field("type").addEventListener("change",toggleRouteFields);
 for (const name of ["time","end"]) field(name).addEventListener("input", () => field("end").setCustomValidity(""));
 function openEditor(item, mode) {
+  editorURL = item.url || "";
   editing = mode === "edit" ? {id:item.id, date} : null;
   $("editor-heading").textContent = editing ? "Edit stop" : "Add stop";
   $("remove").hidden = !editing;
@@ -273,6 +303,16 @@ $("days").addEventListener("click", event => {
   save();
 });
 $("timeline").addEventListener("click", event => {
+  const breakfast = event.target.closest("[data-breakfast]");
+  if (breakfast) {
+    const name = breakfast.dataset.breakfast;
+    const venue = breakfastVenues[name];
+    const [,timing] = breakfastByDate[date].find(([choice]) => choice === name);
+    const pickup = date === "2027-01-01" && name === "Kimuraya Sohonten Ginza";
+    openEditor({name,type:"Food & drink",status:"Optional",note:timing+" "+venue.detail,map:venue.map,url:venue.url},"new");
+    if (pickup) field("date").value = "2026-12-30";
+    return;
+  }
   const button = event.target.closest("[data-edit]");
   if (!button) return;
   const item = state.items[date].find(candidate => candidate.id === button.dataset.edit);
@@ -411,7 +451,7 @@ form.addEventListener("submit", event => {
     destination:transit ? field("destination").value.trim() : "",
     mode:transit ? field("mode").value : "",
     type:field("type").value, status:field("status").value,
-    note:field("note").value.trim(), map:field("map").value.trim(), url:prior?.url || ""};
+    note:field("note").value.trim(), map:field("map").value.trim(), url:editorURL};
   if (prior && target === editing.date) {
     state.items[target] = state.items[target].map(candidate => candidate.id === prior.id ? item : candidate);
   } else {

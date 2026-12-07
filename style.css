@@ -33,3 +33,14 @@ dialog{width:min(520px,calc(100% - 26px));max-height:94vh;border:1px solid var(-
 .alternate-card .alternate-meta{color:var(--muted);font-size:.79rem;margin-top:3px}
 .alternate-actions{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;font-size:.8rem}
 .alternate-card>a{font-size:.8rem}
+
+.breakfast{margin:0 0 20px;padding:13px 14px 14px;border:1px solid #dfd6c1;border-radius:11px;background:#f7f0e1}
+.breakfast>h3{margin:0 0 8px;font:1.3rem/1.2 var(--serif)}
+.breakfast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.breakfast-card{border:1px solid #e3ddce;border-radius:8px;background:var(--white);padding:10px 11px;display:flex;flex-direction:column}
+.breakfast-card h4{font-size:.95rem;line-height:1.25;margin:2px 0 0}
+.breakfast-card p{font-size:.82rem;margin:5px 0;color:var(--muted)}
+.breakfast-card .breakfast-style{color:var(--red);font-weight:700;margin-top:0}
+.breakfast-card .breakfast-timing{color:var(--ink)}
+.breakfast-card .place-meta{margin-top:auto;padding-top:5px}
+@media(max-width:560px){.breakfast-grid{grid-template-columns:1fr}}

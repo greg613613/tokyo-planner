@@ -454,3 +454,100 @@ const alternateNotes = {
  "Hotel to Haneda":["Compare the bus and train","Use the hotel’s airport access information to check the bus fallback and keep the 15:00 airport target.",tripAccess.hotel],
  "Airport check-in, security and boarding":["Earlier airport arrival","Use the first convenient transfer if you want more time for security, food or boarding.",tripAccess.hotel]
 };
+
+const breakfastVenues = {
+ "Ginza ONO Gratia": {
+  area:"Tsukiji", style:"Sweet or savory", map:"GINZA ONO Gratia Mitsui Garden Hotel Ginza Tsukiji 4-7-1 Tsukiji",
+  detail:"Order the overnight-soaked ONO French toast, or the Japanese plate with kabosu somen. Your hotel’s posted breakfast hours are 07:00–11:00, last order 10:30.",
+  url:"https://www.gardenhotels.co.jp/ginza-tsukiji/eng/breakfast/"
+ },
+ "Tsukiji Marutake": {
+  area:"Tsukiji", style:"Sweet-salty", map:"Tsukiji Marutake 4-10-10 Tsukiji Tokyo",
+  detail:"Try a piece of thick, sweet-salty tamagoyaki from the market. It’s a quick bite before a hotel rest or an early train. The shop closes on market holidays.",
+  url:"https://www.tsukiji-marutake.com/shop/"
+ },
+ "Tricolore Honten": {
+  area:"Ginza", style:"Sweet", map:"Ginza Tricolore Honten 5-9-17 Ginza Tokyo",
+  detail:"Order the house apple pie with a café au lait, or add the toast set for a fuller breakfast. The classic Ginza kissaten usually opens at 08:00. Pastry availability and holiday hours can vary.",
+  url:"https://www.celestinehotels.jp/ginza/journal/20250225/"
+ },
+ "Maguroya Kurogin": {
+  area:"Tsukiji", style:"Savory", map:"Maguroya Kurogin Tsukijihonten 4-10-12 Tsukiji Tokyo",
+  detail:"From your Tokyo Food list. Try the three-cut bluefin tuna rice bowl. Tsukiji lists opening as 08:00 or 08:30. Check the shop’s latest hours before heading over.",
+  url:"https://www.tsukiji.or.jp/english/shoplist/cat-d/cat-13/449/"
+ },
+ "Kasho Umon Tokinokane": {
+  area:"Kawagoe", style:"Sweet", map:"Kasho Umon Tokinokane 15-13 Saiwaicho Kawagoe",
+  detail:"Get a warm imokoi, a steamed sweet potato and red bean bun. This Time Bell branch normally opens at 10:00. Check its year-end hours.",
+  url:"https://imokoi.com/"
+ },
+ "Kimuraya Sohonten Ginza": {
+  area:"Ginza", style:"Sweet", map:"Kimuraya Sohonten Ginza Main Store 4-5-7 Ginza Tokyo",
+  detail:"Get sakura anpan, a sakadane-leavened red bean bun with a salted cherry blossom, or an an-butter bun. The flagship opens at 10:00 and lists Dec 31 and Jan 1 as closures.",
+  url:"https://www.kimuraya-sohonten.co.jp/shoplist/detail/29"
+ },
+ "Bread, Espresso & Omotesando": {
+  area:"Harajuku", style:"Sweet or savory", map:"Bread Espresso and Omotesando 3-4-9 Jingumae Tokyo",
+  detail:"Try the buttery Mou shokupan with red bean paste and butter, or with four jams. The weekday morning menu runs from 08:00 to 11:00. Bacon and eggs or a French-toast croque monsieur are savory options.",
+  url:"https://bread-espresso.jp/shop/omotesando.html"
+ },
+ "Douhatsu Shinkan": {
+  area:"Yokohama", style:"Sweet", map:"Douhatsu Shinkan 164 Yamashitacho Yokohama",
+  detail:"From your Chinatown shortlist. Grab a custard egg tart from the bakery counter. The shop lists a 10:30 opening and is next to the engraving stop.",
+  url:"https://www.douhatsu.co.jp/sinkan/"
+ },
+ "Shatenki Nigo-ten": {
+  area:"Yokohama", style:"Savory", map:"Shatenki Nigouten 謝甜記 貮号店 189-9 Yamashitacho Yokohama",
+  detail:"Try seafood congee. The regular Tuesday opening is 08:30, but the shop asks visitors to confirm changes to its hours.",
+  url:"https://www.shatenki-nigouten.co.jp/view/page/chinatown"
+ },
+ "Tsukiji Hongwanji Café Tsumugi": {
+  area:"Tsukiji", style:"Savory", map:"Tsukiji Hongwanji Cafe Tsumugi 3-15-1 Tsukiji Tokyo",
+  detail:"Order the temple café’s 18-dish Japanese breakfast with rice porridge. The breakfast window is 08:00–10:30, and the café takes reservations.",
+  url:"https://tsukijihongwanji.jp/news/6056/"
+ },
+ "bills Ginza": {
+  area:"Ginza", style:"Sweet or savory", map:"bills Ginza Okura House 2-6-12 Ginza Tokyo",
+  detail:"Try ricotta hotcakes with banana and honeycomb butter, or soft scrambled eggs for a savory breakfast. Breakfast ends at 11:00. The venue’s holiday page lists an 08:30 opening on Dec 31 and closure on Jan 1.",
+  url:"https://www.billsjapan.com/en/locations/ginza"
+ }
+};
+
+const breakfastByDate = {
+ "2026-12-25": [
+  ["Ginza ONO Gratia","After check-in. Take the French-toast option if you want to eat and rest in the same building."],
+  ["Tsukiji Marutake","Early market bite near the hotel, if you have energy after dropping your bags."]
+ ],
+ "2026-12-26": [
+  ["Tricolore Honten","Around 08:45 before the slow morning at the hotel. A light breakfast leaves room for Shinjuku tsukemen."],
+  ["Maguroya Kurogin","Around 08:45 for the savory option. Share a tuna bowl if you want to keep lunch on schedule."]
+ ],
+ "2026-12-27": [
+  ["Kasho Umon Tokinokane","Around 10:30 as you start the old-town walk. Pick up the bun by the Time Bell and keep moving toward the chopstick shop."],
+  ["Ginza ONO Gratia","Around 07:30 if you want a full breakfast before the 09:00 departure to Kawagoe."]
+ ],
+ "2026-12-28": [
+  ["Kimuraya Sohonten Ginza","Around 10:00 before leaving for Harajuku. Pick up buns to eat with a coffee in Ginza."],
+  ["Bread, Espresso & Omotesando","If you want the red bean and butter toast, leave the hotel around 10:00 instead of 11:40 to catch the morning menu."]
+ ],
+ "2026-12-29": [
+  ["Douhatsu Shinkan","Pick up an egg tart around 11:00 after the waterfront walk. It’s right by Yokohama Bazaar."],
+  ["Shatenki Nigo-ten","Around 10:00 if you prefer a sit-down congee breakfast. Shorten the waterfront walk and keep the 11:15 engraving stop. Skip it if the queue threatens that window."]
+ ],
+ "2026-12-30": [
+  ["Tsukiji Hongwanji Café Tsumugi","Around 09:00, with plenty of time before leaving for Toyosu. This is my first pick for a distinctive savory breakfast."],
+  ["Tsukiji Marutake","A quick market bite in place of a full breakfast if you want lunch at the spa."]
+ ],
+ "2026-12-31": [
+  ["bills Ginza","Around 09:15. Use this in place of the late market meal if vendors take New Year’s Eve off. The market calendar marks Dec 31 as a closure day. Individual vendors set their own hours."],
+  ["Ginza ONO Gratia","Around 09:30 for a shorter outing. Confirm the hotel’s holiday service and whether breakfast is included."]
+ ],
+ "2027-01-01": [
+  ["Ginza ONO Gratia","Aim for 09:30–10:00 and ask the hotel to confirm Jan 1 service. Choose French toast or the Japanese plate. Bills is closed on New Year’s Day."],
+  ["Kimuraya Sohonten Ginza","Buy a sakura anpan on Dec 30 for an easy New Year’s Day breakfast. The flagship is closed Dec 31 and Jan 1."]
+ ],
+ "2027-01-02": [
+  ["bills Ginza","Around 09:30. The Ginza location lists Jan 1 as closed, with regular breakfast from 08:30. Check Jan 2 service before heading over and keep the shopping and airport buffer."],
+  ["Ginza ONO Gratia","Around 09:30 if you want to stay near your luggage. Confirm holiday hours with the hotel."]
+ ]
+};
