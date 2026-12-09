@@ -1,7 +1,7 @@
 const mapLists = {
-  "Tokyo shops": ["https://maps.app.goo.gl/HmFs1LMZTXBbS1Z5A", "Shopping", "HINOYA|Kappabashi Kitchen Supply Town|beller鎌倉店|Uniqlo Ginza Flagship Store|Onitsuka Tiger Yellow Concept Store|cas:pace 殼空間|FU WA RI|Yohji Yamamoto Pour Homme (Seibu Shibuya Department Store)|ABC-MART GRAND STAGE Lumine Yurakucho shop|Kapital|Dengama|glänta kichijoji|Loft|Don Quijote Asakusa|Junky Special|BicCamera Shinjuku West Store|YushaKobo Custom Keyboard Shop|B-SIDE LABEL 原宿店|ABC-MART Shinjuku Honten Shop|GU Ginza Store|Seisuke Knife - Asakusa|Donguri Republic (Ghibli Store in Tokyo Skytree Town Solamachi)|Mori Art Museum Shop|TRAVELER’S FACTORY STATION|Nagaike Water Park|Sapporo Draft Beer Black Label THE BAR|Pokémon Store Tokyo Station Shop|Ginza Itoya|HANDS Ginza|BicCamera AKIBA|Animate Akihabara|2nd Street Shinjuku 2|Shinjuku Golden-Gai|Evisu Daikanyama Tokyo|2nd Street Daikanyama|SECOND HAND wholesale|Book-Off Shinjuku|GENERAL STORE RAILYARD 秋葉原|Nezu Shrine|Akihabara Radio Kaikan|Tokyo Solamachi|Yodobashi Ueno|Lawson Fujikawaguchiko Town hall|The Art of Tea TOKYO|Antiques Kimono Lily|Iwakiya|Tsurugaoka Hachiman-gu|Kiddy Land|HANDS Shinjuku Store|BicCamera Yurakucho Store|Daiso Marronnier Gate Ginza Store|Yanaka Ginza|77384 Miles Ave|Don Quijote Ginza Honkan|Chiikawa Bakery|9090 東京店|Levi’s Harajuku Store|Kirin City Plus Yokohama Bay Quarter|Ginza Loft|Pokémon Center DX|Nihombashi Takashimaya Shopping Center - New Building"],
+  "Tokyo shops": ["https://maps.app.goo.gl/HmFs1LMZTXBbS1Z5A", "Shopping", "HINOYA|Kappabashi Kitchen Supply Town|beller鎌倉店|Uniqlo Ginza Flagship Store|Onitsuka Tiger Yellow Concept Store|cas:pace 殼空間|FU WA RI|Yohji Yamamoto Pour Homme (Seibu Shibuya Department Store)|ABC-MART GRAND STAGE Lumine Yurakucho shop|Kapital|Dengama|glänta kichijoji|Loft|Don Quijote Asakusa|Junky Special|BicCamera Shinjuku West Store|YushaKobo Custom Keyboard Shop|B-SIDE LABEL 原宿店|ABC-MART Shinjuku Honten Shop|GU Ginza Store|Seisuke Knife - Asakusa|Donguri Republic (Ghibli Store in Tokyo Skytree Town Solamachi)|Mori Art Museum Shop|TRAVELER’S FACTORY STATION|Nagaike Water Park|Sapporo Draft Beer Black Label THE BAR|Pokémon Store Tokyo Station Shop|Ginza Itoya|HANDS Ginza|BicCamera AKIBA|Animate Akihabara|2nd Street Shinjuku 2|Shinjuku Golden-Gai|Evisu Daikanyama Tokyo|2nd Street Daikanyama|SECOND HAND wholesale|Book-Off Shinjuku|GENERAL STORE RAILYARD 秋葉原|Nezu Shrine|Akihabara Radio Kaikan|Tokyo Solamachi|Yodobashi Ueno|Lawson Fujikawaguchiko Town hall|The Art of Tea TOKYO|Antiques Kimono Lily|Iwakiya|Tsurugaoka Hachiman-gu|Kiddy Land|HANDS Shinjuku Store|BicCamera Yurakucho Store|Daiso Marronnier Gate Ginza Store|Yanaka Ginza|77384 Miles Ave|Don Quijote Ginza Honkan|Chiikawa Bakery|9090 東京店|Levi’s Harajuku Store|Kirin City Plus Yokohama Bay Quarter|Ginza Loft|Pokémon Center DX|Nihombashi Takashimaya Shopping Center - New Building|Astop Akiba Culture's Zone shop|amiami Akihabara Figure Tower|FAMIMA FLAGSHIP STORE"],
   "Tokyo Monuments": ["https://maps.app.goo.gl/bzE1jo1neQvt3XYTA", "Sightseeing", "Takagi Shrine|Takeshita Street|Meguro River Cherry Blossoms Promenade|Cat St|Godzilla Head|Daikoku Parking Area|Zojo-ji|Hamarikyu Gardens|Suga Shrine Otokodan|Tsurugaoka Hachiman-gu|Karasumori Shrine|Yasukuni Shrine|Sakura Jingū Shrine|Koami Shrine|Lawson Fujikawaguchiko Town hall|Kawaguchi Asama Shrine|Yodobashi Ueno|Goryo Shrine|Akihabara Radio Kaikan|Evisu Daikanyama Tokyo|Ginza Itoya|Pokémon Store Tokyo Station Shop|Sapporo Draft Beer Black Label THE BAR|MUJI Ginza|Nagaike Water Park|Gōtoku-ji Temple|Akihabara Electric Town|Hachiko Statue|Tokyo Skytree|Kotoku-in|Kamakurakōkō-Mae Station|Shibuya Sky|Hie Shrine|Shibuya Scramble Crossing|Meiji Jingu|Sensō-ji|Akiba Shrine|Nezu Shrine"],
-  "Tokyo Food": ["https://maps.app.goo.gl/848L4ajY2t5pHj3S7", "Food & drink", "Iyoshi Cola|Melon & Roman|YAKITORI Torikizoku Shibuya Mark City Mae Store|Jambo Hanare|牛たんの檸檬 秋葉原店|Maguroya Kurogin|Kasagawa Seafood Bowls|Jikasei MENSHO|Kaiten Sushi Numazuko|The Art of Tea TOKYO|Suzukien Asakusa matcha gelato|Imo Pippi|Ginkado|Gyukatsu Motomura Ueno Branch|Omoide Yokocho Memory Lane|Ichinoya Japanese Black Wagyu Asakusa|Chacha Koubou Futatsume|Kagetsudō Melon Pan|浅草うなな Asakusa Unana 国産鰻焼おにぎり"]
+  "Tokyo Food": ["https://maps.app.goo.gl/848L4ajY2t5pHj3S7", "Food & drink", "Age.3|Ginza Tsubo-Yakiimo|Iyoshi Cola|Melon & Roman|YAKITORI Torikizoku Shibuya Mark City Mae Store|Jambo Hanare|牛たんの檸檬 秋葉原店|Maguroya Kurogin|Kasagawa Seafood Bowls|Jikasei MENSHO|Kaiten Sushi Numazuko|The Art of Tea TOKYO|Suzukien Asakusa matcha gelato|Imo Pippi|Ginkado|Gyukatsu Motomura Ueno Branch|Omoide Yokocho Memory Lane|Ichinoya Japanese Black Wagyu Asakusa|Chacha Koubou Futatsume|Kagetsudō Melon Pan|浅草うなな Asakusa Unana 国産鰻焼おにぎり"]
 };
 
 const tiktokCollection = "https://www.tiktok.com/@gfar2000/collection/Jap-7710095939142159135";
@@ -64,7 +64,8 @@ const areaGroups = {
  "Shinjuku":"Godzilla Head|Junky Special|BicCamera Shinjuku West Store|ABC-MART Shinjuku Honten Shop|2nd Street Shinjuku 2|Shinjuku Golden-Gai|Book-Off Shinjuku|HANDS Shinjuku Store|Omoide Yokocho Memory Lane|Suga Shrine Otokodan|Kaiten Sushi Numazuko",
  "Shibuya":"Iyoshi Cola|Yohji Yamamoto Pour Homme (Seibu Shibuya Department Store)|Shibuya Sky|Shibuya Scramble Crossing|Hachiko Statue|Jikasei MENSHO|YAKITORI Torikizoku Shibuya Mark City Mae Store",
  "Asakusa":"Ginkado|Antiques Kimono Lily|Kappabashi Kitchen Supply Town|Dengama|Don Quijote Asakusa|Seisuke Knife - Asakusa|Sensō-ji|Ichinoya Japanese Black Wagyu Asakusa|Chacha Koubou Futatsume|Kagetsudō Melon Pan|浅草うなな Asakusa Unana 国産鰻焼おにぎり|Suzukien Asakusa matcha gelato|Imo Pippi|Akiba Shrine",
- "Akihabara":"Akihabara Electric Town|Akihabara Radio Kaikan|YushaKobo Custom Keyboard Shop|BicCamera AKIBA|Animate Akihabara|GENERAL STORE RAILYARD 秋葉原|牛たんの檸檬 秋葉原店",
+ "Akihabara":"Akihabara Electric Town|Akihabara Radio Kaikan|YushaKobo Custom Keyboard Shop|BicCamera AKIBA|Animate Akihabara|GENERAL STORE RAILYARD 秋葉原|牛たんの檸檬 秋葉原店|Astop Akiba Culture's Zone shop|amiami Akihabara Figure Tower",
+ "Azabudai":"FAMIMA FLAGSHIP STORE",
  "Oshiage":"Tokyo Skytree|Takagi Shrine|Tokyo Solamachi|Donguri Republic (Ghibli Store in Tokyo Skytree Town Solamachi)",
  "Yurakucho":"ABC-MART GRAND STAGE Lumine Yurakucho shop|BicCamera Yurakucho Store",
  "Tokyo Station":"TRAVELER’S FACTORY STATION|Pokémon Store Tokyo Station Shop",
@@ -90,6 +91,10 @@ const areaGroups = {
 };
 
 const placeNotes = {
+ "Astop Akiba Culture's Zone shop":"Browse rental display cases for secondhand anime figures and collectibles in Akihabara.",
+ "amiami Akihabara Figure Tower":"Browse figures and collectibles near Akihabara Station. Pair with Astop if you make an Akihabara outing.",
+ "FAMIMA FLAGSHIP STORE":"FAMIMA P ARK in Azabudai Hills. An optional konbini snack stop if you visit teamLab Borderless.",
+ "Ginza Tsubo-Yakiimo":"Warm clay-pot roasted sweet potato. Opens at 13:30 Tuesday–Friday and noon on weekends and public holidays. Check year-end closures.",
  "Loft":"This pin is labeled corporate office. The retail branch is saved separately as Ginza Loft.",
  "Yohji Yamamoto Pour Homme (Seibu Shibuya Department Store)":"Google Maps lists this branch as permanently closed.",
  "77384 Miles Ave":"This address does not identify a Japan trip stop. Open the original list to inspect the pin.",
@@ -193,6 +198,11 @@ const planIdeas = [
 // Use street addresses for similarly named branches and make unresolved saves
 // accessible through their original list instead of guessing a destination.
 const mapQueries = {
+ "Astop Akiba Culture's Zone shop":"Astop AKIBA Culture's ZONE Akihabara Tokyo",
+ "amiami Akihabara Figure Tower":"AmiAmi Akihabara Figure Tower Akihabara Tokyo",
+ "FAMIMA FLAGSHIP STORE":"FAMIMA PARK AZABUDAI 5-2-10 Toranomon Tokyo",
+ "Age.3":"Age.3 GINZA 1-24-11 Ginza Tokyo",
+ "Ginza Tsubo-Yakiimo":"Ginza Tsuboyaki-imo 7-6-4 Ginza Tokyo",
  "Haneda arrival":"Haneda Airport Tokyo",
  "Onitsuka Tiger Yellow Concept Store":"Onitsuka Tiger Yellow Concept Store 5-6-2 Ginza Tokyo",
  "HINOYA":"HINOYA 6-10-14 Ueno Taito Tokyo",
@@ -223,6 +233,9 @@ const mapQueries = {
  "Flexible New Year’s Day dinner":null
 };
 const officialPlaceLinks = {
+ "Astop Akiba Culture's Zone shop":["https://www.astop.co.jp/zone/en/about/","Store details"],
+ "FAMIMA FLAGSHIP STORE":["https://www.family.co.jp/famima/english/flagship.html","Store and hours"],
+ "Ginza Tsubo-Yakiimo":["https://www.imo-tsubo.com/","Shop and hours"],
  "Sembikiya dessert":["https://www.ginza.jp/en/shop/845","Fruit parlor"],
  "Woodworks Kawagoe":["https://www.kawagoe-kankou.net/en/taiken/","Workshop guide"],
  "Yokohama Bazaar":["https://www.chinatown.or.jp/shop/%E6%A8%AA%E6%BF%B1%E3%83%90%E3%82%B6%E3%83%BC%E3%83%AB%E4%BA%8B%E5%8B%99%E5%AE%A4/","Bazaar hours"],
@@ -377,9 +390,11 @@ const tripTiming = {
 
 // Nearby backups from the saved places, keyed by the stop they can cover.
 const alternatePlaces = {
- "Slow morning at the hotel":[["Ginza Tsubo-Yakiimo","A nearby snack if you want a short outing before Shinjuku."]],
+ "Akihabara Electric Town":[["Astop Akiba Culture's Zone shop","Browse the display cases for secondhand figures."],["amiami Akihabara Figure Tower","A dedicated figure stop near the station."]],
+ "teamLab Borderless":[["FAMIMA FLAGSHIP STORE","Pick up a snack at the Azabudai Hills flagship if you’re already there."]],
+ "Slow morning at the hotel":[["Age.3","An 11:00 sweet bite near the hotel if you have time before leaving for Shinjuku."]],
  "Uniqlo Ginza Flagship Store":[["GU Ginza Store","Another Ginza clothing stop."],["Ginza Loft","A nearby option for stationery, home goods and gifts."]],
- "Sembikiya dessert":[["Age.3","A portable dessert if you want a shorter stop."],["Ginza Tsubo-Yakiimo","Clay-pot roasted sweet potato, also in Ginza."]],
+ "Sembikiya dessert":[["Age.3","A portable dessert if you want a shorter stop."],["Ginza Tsubo-Yakiimo","Share a warm clay-pot sweet potato in Ginza. The shop opens at 13:30 on Fridays."]],
  "Marunouchi winter lights":[["Pokémon Store Tokyo Station Shop","Stay near Tokyo Station and go indoors if the weather is poor."],["TRAVELER’S FACTORY STATION","Small stationery stop in Tokyo Station."]],
  "Fuunji Shinjuku Honten":[["Hayashida Shinjuku","A hot shoyu ramen backup if the tsukemen line is too long or lunch service has ended."],["Kaiten Sushi Numazuko","A Shinjuku sushi option if the group wants a different lunch."]],
  "Lunch arrival and queue buffer":[["Hayashida Shinjuku","Switch lunch spots if the Fuunji queue would run past its lunch service."]],
@@ -456,6 +471,16 @@ const alternateNotes = {
 };
 
 const breakfastVenues = {
+ "Age.3": {
+  area:"Ginza", style:"Sweet", map:"Age.3 GINZA 1-24-11 Ginza Tokyo",
+  detail:"From your Tokyo Food list. Try a freshly fried sandwich filled with whipped cream. The Ginza counter opens at 11:00.",
+  url:"https://age3sando.com/en/shop"
+ },
+ "Kasagawa Seafood Bowls": {
+  area:"Tsukiji", style:"Savory", map:"Kasagawa Suisan 4-9-10 Tsukiji Tokyo",
+  detail:"From your Tokyo Food list. Order a kaisendon (seafood rice bowl). The restaurant lists a 07:00 opening and says Jan 1 is its only year-end closure.",
+  url:"https://tabelog.com/en/tokyo/A1313/A131301/13303209/"
+ },
  "Ginza ONO Gratia": {
   area:"Tsukiji", style:"Sweet or savory", map:"GINZA ONO Gratia Mitsui Garden Hotel Ginza Tsukiji 4-7-1 Tsukiji",
   detail:"Order the overnight-soaked ONO French toast, or the Japanese plate with kabosu somen. Your hotel’s posted breakfast hours are 07:00–11:00, last order 10:30.",
@@ -520,7 +545,8 @@ const breakfastByDate = {
  ],
  "2026-12-26": [
   ["Tricolore Honten","Around 08:45 before the slow morning at the hotel. A light breakfast leaves room for Shinjuku tsukemen."],
-  ["Maguroya Kurogin","Around 08:45 for the savory option. Share a tuna bowl if you want to keep lunch on schedule."]
+  ["Maguroya Kurogin","Around 08:45 for the savory option. Share a tuna bowl if you want to keep lunch on schedule."],
+  ["Age.3","Go at 11:00 for a sweet late breakfast before the 12:10 train outing. Share one if you want room for tsukemen, and skip it if the line cuts into travel time."]
  ],
  "2026-12-27": [
   ["Kasho Umon Tokinokane","Around 10:30 as you start the old-town walk. Pick up the bun by the Time Bell and keep moving toward the chopstick shop."],
@@ -540,7 +566,8 @@ const breakfastByDate = {
  ],
  "2026-12-31": [
   ["bills Ginza","Around 09:15. Use this in place of the late market meal if vendors take New Year’s Eve off. The market calendar marks Dec 31 as a closure day. Individual vendors set their own hours."],
-  ["Ginza ONO Gratia","Around 09:30 for a shorter outing. Confirm the hotel’s holiday service and whether breakfast is included."]
+  ["Ginza ONO Gratia","Around 09:30 for a shorter outing. Confirm the hotel’s holiday service and whether breakfast is included."],
+  ["Kasagawa Seafood Bowls","Around 09:00 for a savory breakfast, or use the existing 11:30 market slot. The shop lists its own holiday hours separately from the market calendar."]
  ],
  "2027-01-01": [
   ["Ginza ONO Gratia","Aim for 09:30–10:00 and ask the hotel to confirm Jan 1 service. Choose French toast or the Japanese plate. Bills is closed on New Year’s Day."],
