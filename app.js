@@ -25,7 +25,8 @@ function destinationLink(item, place) {
   const {name, map} = item;
   const area = place?.area ?? item.area ?? "";
   const standardMaps = [name, `${name} ${area}`, ...(legacyMapQueries[name] ?? [])];
-  if (map && /^https?:\/\//i.test(map)) return map;\n  if (map && !standardMaps.includes(map)) return mapURL(mapQueries[map] || map);
+  if (map && (map.startsWith("http://") || map.startsWith("https://"))) return map;
+  if (map && !standardMaps.includes(map)) return mapURL(mapQueries[map] || map);
   if (Object.hasOwn(mapQueries,name)) return mapQueries[name] ? mapURL(mapQueries[name]) : "";
   return area === "Area to check" || item.type === "Break" || item.type === "Travel" && item.end ? "" : mapURL(name,area);
 }
@@ -214,7 +215,7 @@ function renderTimeline() {
       ${item.note ? `<p>${escapeHTML(item.note)}</p>` : ""}
       <div class="stop-actions"><button data-edit="${escapeHTML(item.id)}">Edit / move</button>
       ${alternativesButton("stop",item.id)}
-      ${anchor(destinationLink(item,place),route ? "Open directions" : "Search Maps")}
+      ${anchor(destinationLink(item,place),(route || item.map?.includes("/maps/dir/")) ? "Open directions" : "Search Maps")}
       ${links.join("")}</div></div></article>`;
   }).join("") || '<p class="empty">No stops yet. Add a saved place or create your own.</p>';
   $("timeline").innerHTML = breakfastPanel(date,items) + stops;
