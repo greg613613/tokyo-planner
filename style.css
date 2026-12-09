@@ -44,3 +44,25 @@ dialog{width:min(520px,calc(100% - 26px));max-height:94vh;border:1px solid var(-
 .breakfast-card .breakfast-timing{color:var(--ink)}
 .breakfast-card .place-meta{margin-top:auto;padding-top:5px}
 @media(max-width:560px){.breakfast-grid{grid-template-columns:1fr}}
+
+.view-tabs{display:flex;gap:8px;margin:4px 0 14px;border-bottom:1px solid var(--line)}
+.view-tab{border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;background:var(--white);padding:10px 17px;font-weight:700;color:var(--muted)}
+.view-tab[aria-current="true"]{background:var(--deep);border-color:var(--deep);color:white}
+.page-view[hidden]{display:none!important}
+.reservations-intro{padding:26px 4px 18px}
+.reservations-intro h2{font:clamp(1.8rem,3vw,2.8rem)/1.1 var(--serif);letter-spacing:-.035em;margin:0 0 10px}
+.reservations-intro p:last-child{color:var(--muted);margin:0}
+.reservation-group{margin:0 0 24px}
+.reservation-heading{display:flex;align-items:center;gap:10px;margin:12px 0}
+.reservation-heading h3{margin:0;font:1.35rem/1.2 var(--serif)}
+.reservation-heading span{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 8px;border-radius:99px;background:var(--soft);color:var(--deep);font-weight:750;font-size:.85rem}
+.reservation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reservation-card{border:1px solid var(--line);border-radius:13px;background:var(--white);padding:17px;min-width:0}
+.reservation-card-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.reservation-kind{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:750;color:var(--red)}
+.reservation-date{font-size:.78rem;color:var(--muted);text-align:right}
+.reservation-card h4{font:1.2rem/1.2 var(--serif);margin:10px 0 5px}
+.reservation-time{font-weight:720;color:var(--deep);margin:0 0 8px!important}
+.reservation-card p{font-size:.91rem;color:var(--muted);margin:0 0 12px}
+.reservation-actions{display:flex;flex-wrap:wrap;gap:14px;font-weight:650;font-size:.88rem}
+@media(max-width:680px){.reservation-grid{grid-template-columns:1fr}.view-tabs{margin-top:2px}.reservations-intro{padding:20px 2px 12px}}
