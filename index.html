@@ -18,6 +18,11 @@
     <div><p class="kicker">TOKYO · KAWAGOE · YOKOHAMA</p><h1 id="page-title">Winter in Japan<span>.</span></h1><p class="subhead">Dec 25–Jan 2 <span>·</span> Mitsui Garden Hotel Ginza Tsukiji</p></div>
     <div class="hero-art" aria-hidden="true"><div class="sun"></div><span>冬</span></div>
   </section>
+  <nav id="page-tabs" class="view-tabs" aria-label="Planner pages">
+    <button class="view-tab" type="button" data-page="itinerary" aria-current="true">Itinerary</button>
+    <button class="view-tab" type="button" data-page="reservations" aria-current="false">Reservations</button>
+  </nav>
+  <section id="itinerary-view" class="page-view" aria-label="Itinerary">
   <nav id="days" aria-label="Trip dates" class="date-strip"></nav>
   <div class="workspace">
     <section aria-labelledby="day-title" class="agenda">
@@ -39,6 +44,15 @@
       <details class="sources"><summary>Original lists</summary><ul id="source-links"></ul></details>
     </aside>
   </div>
+  </section>
+  <section id="reservations-view" class="page-view" aria-labelledby="reservations-title" hidden>
+    <div class="reservations-intro">
+      <p class="kicker">BOOKINGS · TICKETS · OPTIONS</p>
+      <h2 id="reservations-title">Reservations & tickets</h2>
+      <p>Confirmed items are separated from options to book only if you decide to do them. Check holiday hours before booking.</p>
+    </div>
+    <div id="reservation-list"></div>
+  </section>
   <footer><span>All times are Japan local time.</span><span id="save-state">Edits save in this browser.</span></footer>
 </main>
 <div id="alternatives" class="alternatives" popover="auto" role="dialog" aria-labelledby="alternatives-heading" aria-describedby="alternatives-stop">
