@@ -5,7 +5,7 @@ const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({
   "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
 }[char]));
 const categories = ["Food & drink","Shopping","Sightseeing","Nightlife","Travel","Break","Tips"];
-const statuses = ["Planned","Booked","Optional","Check first"];
+const statuses = ["Planned","Booked","Optional","Check first","Tentative"];
 const keyName = name => name.normalize("NFKC").trim().toLowerCase();
 const todayDate = (date, options) => new Intl.DateTimeFormat("en-US", {
   timeZone:"UTC", ...options
@@ -25,7 +25,7 @@ function destinationLink(item, place) {
   const {name, map} = item;
   const area = place?.area ?? item.area ?? "";
   const standardMaps = [name, `${name} ${area}`, ...(legacyMapQueries[name] ?? [])];
-  if (map && !standardMaps.includes(map)) return mapURL(mapQueries[map] || map);
+  if (map && /^https?:\/\//i.test(map)) return map;\n  if (map && !standardMaps.includes(map)) return mapURL(mapQueries[map] || map);
   if (Object.hasOwn(mapQueries,name)) return mapQueries[name] ? mapURL(mapQueries[name]) : "";
   return area === "Area to check" || item.type === "Break" || item.type === "Travel" && item.end ? "" : mapURL(name,area);
 }
@@ -68,10 +68,10 @@ for (const [name,venue] of Object.entries(breakfastVenues)) {
   register(name,"Food & drink",venue.area,"Breakfast research",venue.url,venue.detail);
 }
 
-const storageKey = "tokyo-winter-planner-2026-v1";
+const storageKey = "tokyo-winter-planner-2026-v2";
 const starters = Object.fromEntries(starterDays.map(day => [day.date, day.items.map(
-  ([time,name,type,status,note,map,url], index) => ({
-    id:day.date+"-"+index, time, name, type, status, note, map:map || "", url:url || ""
+  ([time,name,type,status,note,map,url,end,origin,destination,mode], index) => ({
+    id:day.date+"-"+index, time, name, type, status, note, map:map || "", url:url || "", end:end || "", origin:origin || "", destination:destination || "", mode:mode || ""
   }))]));
 function logisticsBlocks(dayDate) {
   return (tripTiming[dayDate]?.blocks ?? []).map(
