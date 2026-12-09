@@ -103,7 +103,19 @@ function addTripTiming(plan) {
   return plan;
 }
 function updateSavedMonday(plan) {
-  if (plan.mondayRevision === 1) return plan;
+  if (plan.mondayRevision === 1) {
+    const originals = new Map(logisticsBlocks("2026-12-28").map(stop => [stop.id, stop]));
+    for (const items of Object.values(plan.items)) {
+      for (const item of items) {
+        const stop = originals.get(item.id);
+        if (!stop) continue;
+        if (item.name === "Afternoon meet-up") item.name = stop.name;
+        if (item.note === "Be at your meeting point by 15:15. Keep the rest of the afternoon flexible." ||
+            item.note === "Allow 25–35 min to get to the riverside area, plus a buffer to reach the meeting point.") item.note = stop.note;
+      }
+    }
+    return plan;
+  }
   const monday = "2026-12-28";
   const currentStops = logisticsBlocks(monday);
   const items = plan.items[monday].filter(item => {
