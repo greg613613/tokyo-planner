@@ -102,12 +102,27 @@ function addTripTiming(plan) {
   plan.timingRevision = 1;
   return plan;
 }
+function updateSavedMonday(plan) {
+  if (plan.mondayRevision === 1) return plan;
+  const monday = "2026-12-28";
+  const currentStops = logisticsBlocks(monday);
+  const items = plan.items[monday].filter(item => {
+    const previous = previousMondayStops[item.id];
+    if (!previous) return true;
+    const fields = [item.time,item.name,item.note,item.status,item.map || "",item.url || "",item.end || previous[6],item.type];
+    return fields.some((value,index) => value !== previous[index]);
+  });
+  const existingIds = new Set(items.map(item => item.id));
+  plan.items[monday] = [...items,...currentStops.filter(item => !existingIds.has(item.id))];
+  plan.mondayRevision = 1;
+  return plan;
+}
 function loadPlan() {
   try {
     const stored = JSON.parse(localStorage.getItem(storageKey));
-    if (stored?.items && starterDays.every(day => Array.isArray(stored.items[day.date]))) return addTripTiming(stored);
+    if (stored?.items && starterDays.every(day => Array.isArray(stored.items[day.date]))) return updateSavedMonday(addTripTiming(stored));
   } catch {}
-  return addTripTiming({items:{...starters}, notes:{}});
+  return updateSavedMonday(addTripTiming({items:{...starters}, notes:{}}));
 }
 const state = loadPlan();
 let date = starterDays.some(day => day.date === state.date) ? state.date : starterDays[0].date;

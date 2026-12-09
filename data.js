@@ -138,14 +138,7 @@ const starterDays = [
  ["12:45","Lunch & sweet-potato snack","Food & drink","Optional","Pick something along the old-town route, then head back to Tokyo.","Kashiya Yokocho Kawagoe"],
  ["18:30","Sushi or omakase in Tokyo","Food & drink","Check first","Keep this open for the sushi reservation you choose. Confirm Dec 27 availability.","sushi Ginza Tokyo"]
  ]},
- {date:"2026-12-28",short:"Shibuya",title:"Shibuya shopping & skyline",areas:["Harajuku","Shibuya","Ueno"],summary:"Shop from Harajuku toward Shibuya, anchor the afternoon around Shibuya Sky, and leave the evening open.",items:[
- ["12:30","9090 Tokyo & Levi’s Harajuku","Shopping","Optional","Pair the shops with a walk down Cat Street. Ask Levi’s about embroidery.","9090 東京店 Harajuku"],
- ["14:15","Shibuya PARCO","Shopping","Planned","Nintendo Tokyo and Pokémon Center. Jikasei MENSHO is a lunch option here."],
- ["16:00","Shibuya Sky","Sightseeing","Check first","Target a pre-sunset slot. The official site sells admission up to two weeks ahead.",null,tripSources.sky],
- ["17:30","Shibuya Scramble Crossing","Sightseeing","Planned","Walk past Hachiko and take in the evening street scene."],
- ["18:45","Dinner in Shibuya","Food & drink","Planned","Try Torikizoku or Gyukatsu Motomura. If you book the Ueno omakase mentioned in your outline, move dinner and allow for the transfer.","YAKITORI Torikizoku Shibuya Mark City Mae Store"],
- ["20:15","Karaoke, arcades or live music","Nightlife","Optional","Choose one after dinner and keep the evening flexible.","karaoke arcade Shibuya"]
- ]},
+ {date:"2026-12-28",short:"Asakusa & Ueno",title:"Asakusa afternoon & sushi in Ueno",areas:["Ginza","Asakusa","Oshiage","Ueno"],summary:"Change at the hotel, have afternoon tea in Asakusa, then keep the afternoon flexible before your 19:00 reservation.",items:[]},
  {date:"2026-12-29",short:"Yokohama",title:"Chinatown & the harbor",areas:["Yokohama"],summary:"About 4–5 hours in Yokohama, from morning to mid-afternoon.",items:[
  ["10:00","Yamashita Park & Osanbashi Pier","Sightseeing","Planned","Start at the waterfront. Take the pier rooftop for the Minato Mirai view.","Yamashita Park Yokohama",tripSources.pier],
  ["11:15","Ding Zuyin at Yokohama Bazaar","Shopping","Check first","First floor, 166 Yamashitacho, across from Kanteibyo. Confirm the engraver’s Dec 29 hours and turnaround via the Instagram profile.","Yokohama Bazaar",tripSources.ding],
@@ -160,9 +153,9 @@ const starterDays = [
  ["19:00","Tokyo Skytree","Sightseeing","Booked","Booked entry window is 19:00–19:29. Get to the tower before it starts.",null,tripSources.skytree],
  ["19:30","Sky Restaurant 634","Food & drink","Booked","Dinner for two.",null,tripSources.restaurant]
  ]},
- {date:"2026-12-31",short:"New Year’s Eve",title:"An open New Year’s Eve",areas:["Ginza","Tsukiji","Yurakucho","Shiba","Tokyo Station","Shibuya"],summary:"Keep the day light. Save a skyline outing for this slot if you missed Shibuya Sky.",items:[
+ {date:"2026-12-31",short:"New Year’s Eve",title:"An open New Year’s Eve",areas:["Ginza","Tsukiji","Yurakucho","Shiba","Tokyo Station","Shibuya"],summary:"Keep the day light. This is the alternate day for Shibuya Sky and short Shibuya shopping if holiday hours work.",items:[
  ["11:30","Tsukiji Outer Market","Food & drink","Check first","Try Maguroya Kurogin or Kasagawa Seafood Bowls if their holiday hours fit. Arrive on the early side."],
- ["15:15","Skyline if you missed Shibuya Sky","Sightseeing","Optional","Check short holiday hours and book if needed.","Shibuya Sky",tripSources.sky],
+ ["15:15","Skyline if you missed Shibuya Sky","Sightseeing","Optional","Check holiday hours and book if needed. If you prefer shopping, try Shibuya PARCO in the same afternoon window.","Shibuya Sky",tripSources.sky],
  ["18:30","Dinner near Ginza or Yurakucho","Food & drink","Check first","Choose somewhere with confirmed New Year’s Eve hours. The Yurakucho izakaya alley is one candidate.","Yurakucho Sanchoku Inshokugai"],
  ["23:30","Optional New Year temple visit","Sightseeing","Optional","Zojo-ji is a saved candidate. Check the 2026 schedule and return transport.","Zojo-ji"]
  ]},
@@ -180,6 +173,8 @@ const starterDays = [
 ];
 
 const planIdeas = [
+ ["Asakusa","Food & drink","Sky View Afternoon Tea at Hanabi~Winter afternoon tea at Asakusa View Hotel, 28F. Advance reservation required."],
+ ["Ueno","Food & drink","Sushi Jinsei~Sushi omakase near Ueno Station."],
  ["Ginza","Shopping","Ginza Loft|Don Quijote Ginza Honkan"],
  ["Ginza","Food & drink","Sembikiya dessert"],
  ["Harajuku","Shopping","9090 東京店|Levi’s Harajuku Store"],
@@ -198,6 +193,9 @@ const planIdeas = [
 // Use street addresses for similarly named branches and make unresolved saves
 // accessible through their original list instead of guessing a destination.
 const mapQueries = {
+ "Sky View Afternoon Tea at Hanabi":"THE TOP BAR Hanabi Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo",
+ "Sushi Jinsei":"Sushi Jinsei Ueno 6-14-7 Ueno Tokyo",
+ "Afternoon meet-up":null,
  "Astop Akiba Culture's Zone shop":"Astop AKIBA Culture's ZONE Akihabara Tokyo",
  "amiami Akihabara Figure Tower":"AmiAmi Akihabara Figure Tower Akihabara Tokyo",
  "FAMIMA FLAGSHIP STORE":"FAMIMA PARK AZABUDAI 5-2-10 Toranomon Tokyo",
@@ -233,6 +231,8 @@ const mapQueries = {
  "Flexible New Year’s Day dinner":null
 };
 const officialPlaceLinks = {
+ "Sky View Afternoon Tea at Hanabi":["https://www.viewhotels.co.jp/asakusa/restaurant/hanabi/","Lounge and hours"],
+ "Sushi Jinsei":["https://tabelog.com/en/tokyo/A1311/A131101/13233806/","Restaurant and hours"],
  "Astop Akiba Culture's Zone shop":["https://www.astop.co.jp/zone/en/about/","Store details"],
  "FAMIMA FLAGSHIP STORE":["https://www.family.co.jp/famima/english/flagship.html","Store and hours"],
  "Ginza Tsubo-Yakiimo":["https://www.imo-tsubo.com/","Shop and hours"],
@@ -317,17 +317,15 @@ const tripTiming = {
   ]
  },
  "2026-12-28": {
-  changes: {
-   "9090 Tokyo & Levi’s Harajuku": {end:"13:40"},
-   "Shibuya PARCO": {end:"15:15"},
-   "Shibuya Sky": {end:"17:10"}
-  },
   blocks: [
-   ["shibuya-out","11:40","12:25","Hotel to Harajuku","Travel","Planned","Allow 35–45 min. One option is the Ginza Line to Omote-sando, then walk toward Cat Street.","","9090 東京店 Harajuku","transit",tripAccess.metro],
-   ["cat-street-walk","13:40","14:10","Walk Cat Street to Shibuya","Travel","Planned","Allow 20–30 min from the Harajuku shops to PARCO, including crossings and browsing.","9090 東京店 Harajuku","Shibuya PARCO","walking"],
-   ["shibuya-sky-buffer","15:15","16:00","Walk to Shibuya Sky and check in","Travel","Planned","Allow 15–20 min to walk and find the entrance, with extra time for lockers and timed admission.","Shibuya PARCO","SHIBUYA SKY","walking"],
-   ["shibuya-rest","17:55","18:35","Café break in Shibuya","Break","Optional","Sit down after the skyline and crossing. If dinner is in Ueno, use this time to take the Ginza Line instead."],
-   ["shibuya-return","21:45","22:30","Shibuya to the hotel","Travel","Optional","Ginza Line back to Ginza, then walk. Shift this block earlier if you skip the evening stop.","Shibuya Station",hotelBase,"transit",tripAccess.metro]
+   ["change","10:20","11:10","Hotel break & change","Break","Planned","Leave time to change for afternoon tea and dinner. A collared shirt or dressy sweater, tailored trousers, and comfortable dress shoes fit both stops."],
+   ["asakusa-out","11:10","11:55","Hotel to Asakusa View Hotel","Travel","Planned","Allow 35–45 min. Walk to Ginza Station, take the Ginza Line to Tawaramachi, then walk to the hotel. Find the lounge on the 28th floor.","","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","transit",tripAccess.metro],
+   ["hanabi-tea","12:00","14:15","Sky View Afternoon Tea at Hanabi","Food & drink","Check first","Optional dress-up stop at Asakusa View Hotel, 28F. Winter tea includes sweets and savory bites. Posted weekday price is ¥8,000 per person. Reserve by Dec 26 and aim for noon. Smart casual suits the setting. Leave by 14:15.","","","","https://www.tablecheck.com/ja/viewhotels-asakusa-hanabi/reserve/message"],
+   ["sumida-out","14:15","15:00","Walk toward the Sumida River","Travel","Planned","Allow 25–35 min to get to the riverside area, plus a buffer to reach the meeting point.","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","Kototoi Bridge Sumida River Tokyo","walking"],
+   ["afternoon","15:15","","Afternoon meet-up","Sightseeing","Planned","Be at your meeting point by 15:15. Keep the rest of the afternoon flexible."],
+   ["asakusa-downtime","17:00","18:10","Asakusa café or neighborhood walk","Break","Optional","If you have time, sit down in Asakusa or take a short walk. Leave for Ueno by 18:10."],
+   ["ueno-out","18:10","18:50","Asakusa to Sushi Jinsei","Travel","Planned","Allow 30–40 min including the walk to the station, Ginza Line to Ueno, and finding the elevator. Sushi Jinsei is on the 8th floor at 6-14-7 Ueno.","Asakusa Station Tokyo Metro Ginza Line","Sushi Jinsei Ueno 6-14-7 Ueno Tokyo","transit",tripAccess.metro],
+   ["jinsei","19:00","","Sushi Jinsei","Food & drink","Booked","19:00 JST reservation. 8F, Delicious Plaza, 6-14-7 Ueno. The restaurant is near Ueno Station’s Hirokoji Exit and subway Exit 5b.","","","","https://tabelog.com/en/tokyo/A1311/A131101/13233806/"]
   ]
  },
  "2026-12-29": {
@@ -470,6 +468,21 @@ const alternateNotes = {
  "Airport check-in, security and boarding":["Earlier airport arrival","Use the first convenient transfer if you want more time for security, food or boarding.",tripAccess.hotel]
 };
 
+// Previous Monday defaults for updating itineraries already saved in a browser.
+const previousMondayStops = {
+ "2026-12-28-0":["12:30","9090 Tokyo & Levi’s Harajuku","Pair the shops with a walk down Cat Street. Ask Levi’s about embroidery.","Optional","9090 東京店 Harajuku","","13:40","Shopping"],
+ "2026-12-28-1":["14:15","Shibuya PARCO","Nintendo Tokyo and Pokémon Center. Jikasei MENSHO is a lunch option here.","Planned","","","15:15","Shopping"],
+ "2026-12-28-2":["16:00","Shibuya Sky","Target a pre-sunset slot. The official site sells admission up to two weeks ahead.","Check first","","https://shibuya-scramble-square.com/sky/ticket/","17:10","Sightseeing"],
+ "2026-12-28-3":["17:30","Shibuya Scramble Crossing","Walk past Hachiko and take in the evening street scene.","Planned","","","","Sightseeing"],
+ "2026-12-28-4":["18:45","Dinner in Shibuya","Try Torikizoku or Gyukatsu Motomura. If you book the Ueno omakase mentioned in your outline, move dinner and allow for the transfer.","Planned","YAKITORI Torikizoku Shibuya Mark City Mae Store","","","Food & drink"],
+ "2026-12-28-5":["20:15","Karaoke, arcades or live music","Choose one after dinner and keep the evening flexible.","Optional","karaoke arcade Shibuya","","","Nightlife"],
+ "2026-12-28-logistics-shibuya-out":["11:40","Hotel to Harajuku","Allow 35–45 min. One option is the Ginza Line to Omote-sando, then walk toward Cat Street.","Planned","","https://www.tokyometro.jp/en/subwaymap/index.html","12:25","Travel"],
+ "2026-12-28-logistics-cat-street-walk":["13:40","Walk Cat Street to Shibuya","Allow 20–30 min from the Harajuku shops to PARCO, including crossings and browsing.","Planned","","","14:10","Travel"],
+ "2026-12-28-logistics-shibuya-sky-buffer":["15:15","Walk to Shibuya Sky and check in","Allow 15–20 min to walk and find the entrance, with extra time for lockers and timed admission.","Planned","","","16:00","Travel"],
+ "2026-12-28-logistics-shibuya-rest":["17:55","Café break in Shibuya","Sit down after the skyline and crossing. If dinner is in Ueno, use this time to take the Ginza Line instead.","Optional","","","18:35","Break"],
+ "2026-12-28-logistics-shibuya-return":["21:45","Shibuya to the hotel","Ginza Line back to Ginza, then walk. Shift this block earlier if you skip the evening stop.","Optional","","https://www.tokyometro.jp/en/subwaymap/index.html","22:30","Travel"]
+};
+
 const breakfastVenues = {
  "Age.3": {
   area:"Ginza", style:"Sweet", map:"Age.3 GINZA 1-24-11 Ginza Tokyo",
@@ -553,8 +566,8 @@ const breakfastByDate = {
   ["Ginza ONO Gratia","Around 07:30 if you want a full breakfast before the 09:00 departure to Kawagoe."]
  ],
  "2026-12-28": [
-  ["Kimuraya Sohonten Ginza","Around 10:00 before leaving for Harajuku. Pick up buns to eat with a coffee in Ginza."],
-  ["Bread, Espresso & Omotesando","If you want the red bean and butter toast, leave the hotel around 10:00 instead of 11:40 to catch the morning menu."]
+  ["Kimuraya Sohonten Ginza","Around 10:00 for a light bite before changing at the hotel. Save room for the afternoon tea."],
+  ["Ginza ONO Gratia","Around 09:00 for a sit-down breakfast at the hotel before changing. Share French toast or try the Japanese plate."]
  ],
  "2026-12-29": [
   ["Douhatsu Shinkan","Pick up an egg tart around 11:00 after the waterfront walk. It’s right by Yokohama Bazaar."],
