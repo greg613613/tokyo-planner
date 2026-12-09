@@ -195,7 +195,7 @@ const planIdeas = [
 const mapQueries = {
  "Sky View Afternoon Tea at Hanabi":"THE TOP BAR Hanabi Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo",
  "Sushi Jinsei":"Sushi Jinsei Ueno 6-14-7 Ueno Tokyo",
- "Afternoon meet-up":null,
+ "Sumida River walk":null,
  "Astop Akiba Culture's Zone shop":"Astop AKIBA Culture's ZONE Akihabara Tokyo",
  "amiami Akihabara Figure Tower":"AmiAmi Akihabara Figure Tower Akihabara Tokyo",
  "FAMIMA FLAGSHIP STORE":"FAMIMA PARK AZABUDAI 5-2-10 Toranomon Tokyo",
@@ -321,8 +321,8 @@ const tripTiming = {
    ["change","10:20","11:10","Hotel break & change","Break","Planned","Leave time to change for afternoon tea and dinner. A collared shirt or dressy sweater, tailored trousers, and comfortable dress shoes fit both stops."],
    ["asakusa-out","11:10","11:55","Hotel to Asakusa View Hotel","Travel","Planned","Allow 35–45 min. Walk to Ginza Station, take the Ginza Line to Tawaramachi, then walk to the hotel. Find the lounge on the 28th floor.","","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","transit",tripAccess.metro],
    ["hanabi-tea","12:00","14:15","Sky View Afternoon Tea at Hanabi","Food & drink","Check first","Optional dress-up stop at Asakusa View Hotel, 28F. Winter tea includes sweets and savory bites. Posted weekday price is ¥8,000 per person. Reserve by Dec 26 and aim for noon. Smart casual suits the setting. Leave by 14:15.","","","","https://www.tablecheck.com/ja/viewhotels-asakusa-hanabi/reserve/message"],
-   ["sumida-out","14:15","15:00","Walk toward the Sumida River","Travel","Planned","Allow 25–35 min to get to the riverside area, plus a buffer to reach the meeting point.","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","Kototoi Bridge Sumida River Tokyo","walking"],
-   ["afternoon","15:15","","Afternoon meet-up","Sightseeing","Planned","Be at your meeting point by 15:15. Keep the rest of the afternoon flexible."],
+   ["sumida-out","14:15","15:00","Walk toward the Sumida River","Travel","Planned","Allow 25–35 minutes to reach the riverside.","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","Kototoi Bridge Sumida River Tokyo","walking"],
+   ["afternoon","15:15","","Sumida River walk","Sightseeing","Planned","Take a walk along the river before dinner in Ueno."],
    ["asakusa-downtime","17:00","18:10","Asakusa café or neighborhood walk","Break","Optional","If you have time, sit down in Asakusa or take a short walk. Leave for Ueno by 18:10."],
    ["ueno-out","18:10","18:50","Asakusa to Sushi Jinsei","Travel","Planned","Allow 30–40 min including the walk to the station, Ginza Line to Ueno, and finding the elevator. Sushi Jinsei is on the 8th floor at 6-14-7 Ueno.","Asakusa Station Tokyo Metro Ginza Line","Sushi Jinsei Ueno 6-14-7 Ueno Tokyo","transit",tripAccess.metro],
    ["jinsei","19:00","","Sushi Jinsei","Food & drink","Booked","19:00 JST reservation. 8F, Delicious Plaza, 6-14-7 Ueno. The restaurant is near Ueno Station’s Hirokoji Exit and subway Exit 5b.","","","","https://tabelog.com/en/tokyo/A1311/A131101/13233806/"]
