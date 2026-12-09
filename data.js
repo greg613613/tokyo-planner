@@ -117,59 +117,1388 @@ const tripSources = {
 };
 
 const starterDays = [
- {date:"2026-12-25",short:"Ginza",title:"Land, rest & see the lights",areas:["Ginza","Tsukiji","Tokyo Station","Yurakucho","Harajuku"],summary:"Haneda to Ginza, with room for jet lag and an easy first evening.",items:[
- ["05:05","Haneda arrival","Travel","Booked","Land at Haneda and allow time for immigration, bags and the transfer.","Haneda Airport"],
- ["07:00","Check in, have breakfast & rest","Travel","Booked","Mitsui Garden Hotel Ginza Tsukiji was booked from Dec 24 for early access. Take the morning slowly.","Mitsui Garden Hotel Ginza Tsukiji"],
- ["13:30","Uniqlo Ginza Flagship Store","Shopping","Optional","Keep it near the hotel. Ginza Loft and Don Quijote Ginza Honkan are nearby options."],
- ["15:30","Sembikiya dessert","Food & drink","Optional","Ginza flagship fruit parlor, 5-5-1 Ginza. If you want Harajuku, use this afternoon for 9090 Tokyo and Levi’s embroidery instead.","Ginza Sembikiya Main Store Fruit Parlor"],
- ["17:00","Marunouchi winter lights","Sightseeing","Optional","Walk Marunouchi Naka-dori near Tokyo Station. The December display starts at 16:00.","Marunouchi Naka-dori",tripSources.lights]
- ]},
- {date:"2026-12-26",short:"Shinjuku",title:"Tsukemen & Shinjuku after dark",areas:["Shinjuku"],summary:"Start with noodles, browse Shinjuku, then do dinner and a late evening around the alleys.",items:[
- ["13:30","Fuunji Shinjuku Honten","Food & drink","Check first","Order the special tsukemen. Regular hours are 11:00–15:00 and 17:00–21:00. Check year-end hours and allow for the queue.",null,tripSources.fuunji],
- ["15:30","Junky Special","Shopping","Optional","Browse denim and Americana. BicCamera Shinjuku West and 2nd Street Shinjuku 2 are alternatives."],
- ["17:30","Godzilla Head","Sightseeing","Optional","Quick Kabukicho walk before dinner."],
- ["19:00","Omoide Yokocho Memory Lane","Food & drink","Planned","Pick an izakaya for yakitori. Doroyama is the sit-down alternative."],
- ["21:00","Shinjuku Golden-Gai","Nightlife","Optional","Pick a bar or stay around Omoide Yokocho."]
- ]},
- {date:"2026-12-27",short:"Kawagoe",title:"Kawagoe old town & sushi",areas:["Kawagoe","Ueno","Ginza"],summary:"A half-day out of Tokyo, followed by an open evening for sushi.",items:[
- ["09:00","Train to Kawagoe","Travel","Planned","Allow a transfer from Ginza. Aim to reach the old town around 10:15.","Hon-Kawagoe Station"],
- ["10:30","Kawagoe old town","Sightseeing","Planned","Walk Kurazukuri Street past the Time Bell and Candy Alley.","Kurazukuri Street Kawagoe"],
- ["11:30","Woodworks Kawagoe","Shopping","Check first","Get custom chopsticks if the shop is open and timing works."],
- ["12:45","Lunch & sweet-potato snack","Food & drink","Optional","Pick something along the old-town route, then head back to Tokyo.","Kashiya Yokocho Kawagoe"],
- ["18:30","Sushi or omakase in Tokyo","Food & drink","Check first","Keep this open for the sushi reservation you choose. Confirm Dec 27 availability.","sushi Ginza Tokyo"]
- ]},
- {date:"2026-12-28",short:"Asakusa & Ueno",title:"Asakusa afternoon & sushi in Ueno",areas:["Ginza","Asakusa","Oshiage","Ueno"],summary:"Change at the hotel, have afternoon tea in Asakusa, then keep the afternoon flexible before your 19:00 reservation.",items:[]},
- {date:"2026-12-29",short:"Yokohama",title:"Chinatown & the harbor",areas:["Yokohama"],summary:"About 4–5 hours in Yokohama, from morning to mid-afternoon.",items:[
- ["10:00","Yamashita Park & Osanbashi Pier","Sightseeing","Planned","Start at the waterfront. Take the pier rooftop for the Minato Mirai view.","Yamashita Park Yokohama",tripSources.pier],
- ["11:15","Ding Zuyin at Yokohama Bazaar","Shopping","Check first","First floor, 166 Yamashitacho, across from Kanteibyo. Confirm the engraver’s Dec 29 hours and turnaround via the Instagram profile.","Yokohama Bazaar",tripSources.ding],
- ["11:50","Houtenkaku Shinkan","Food & drink","Planned","Share pan-fried soup dumplings. Try pork and seafood."],
- ["12:40","Kyōkarō Honkan","Food & drink","Planned","Share Sichuan mapo tofu and knife-cut dan dan noodles. Pick up a Douhatsu egg tart if you have room."],
- ["13:55","Yokohama Red Brick Warehouse","Sightseeing","Optional","Browse the shops, skate if time allows, or swap for pudding at Hotel New Grand. Aim to leave Yokohama around 15:00.",null,tripSources.rink]
- ]},
- {date:"2026-12-30",short:"Spa & Skytree",title:"A soak & dinner above Tokyo",areas:["Toyosu","Oshiage","Ginza"],summary:"One spa in the afternoon, then leave time to get to the booked Skytree dinner.",items:[
- ["12:30","Toyosu Manyo Club","Travel","Planned","Default spa for this draft. Saya no Yudokoro and KUDOCHI are alternatives. Aim to leave by 16:15.",null,tripSources.manyo],
- ["17:15","Takagi Shrine","Sightseeing","Optional","Check access and charm-counter hours. If the spa runs long, go directly to Solamachi."],
- ["18:00","Tokyo Solamachi","Shopping","Optional","Browse near the tower. The Donguri Republic Ghibli shop is in your Maps list."],
- ["19:00","Tokyo Skytree","Sightseeing","Booked","Booked entry window is 19:00–19:29. Get to the tower before it starts.",null,tripSources.skytree],
- ["19:30","Sky Restaurant 634","Food & drink","Booked","Dinner for two.",null,tripSources.restaurant]
- ]},
- {date:"2026-12-31",short:"New Year’s Eve",title:"An open New Year’s Eve",areas:["Ginza","Tsukiji","Yurakucho","Shiba","Tokyo Station","Shibuya"],summary:"Keep the day light. This is the alternate day for Shibuya Sky and short Shibuya shopping if holiday hours work.",items:[
- ["11:30","Tsukiji Outer Market","Food & drink","Check first","Try Maguroya Kurogin or Kasagawa Seafood Bowls if their holiday hours fit. Arrive on the early side."],
- ["15:15","Skyline if you missed Shibuya Sky","Sightseeing","Optional","Check holiday hours and book if needed. If you prefer shopping, try Shibuya PARCO in the same afternoon window.","Shibuya Sky",tripSources.sky],
- ["18:30","Dinner near Ginza or Yurakucho","Food & drink","Check first","Choose somewhere with confirmed New Year’s Eve hours. The Yurakucho izakaya alley is one candidate.","Yurakucho Sanchoku Inshokugai"],
- ["23:30","Optional New Year temple visit","Sightseeing","Optional","Zojo-ji is a saved candidate. Check the 2026 schedule and return transport.","Zojo-ji"]
- ]},
- {date:"2027-01-01",short:"New Year’s Day",title:"A slow start to the year",areas:["Ginza","Shinbashi","Nihonbashi","Tokyo Station"],summary:"Keep the day near Ginza and use open venues as they’re confirmed.",items:[
- ["10:30","Breakfast near the hotel","Food & drink","Check first","Start with the hotel or a café you confirm is open.","Mitsui Garden Hotel Ginza Tsukiji"],
- ["13:00","Karasumori Shrine & Ginza walk","Sightseeing","Optional","A small shrine in the saved list. Allow for hatsumode crowds and change course if the line is long.","Karasumori Shrine"],
- ["17:30","Flexible New Year’s Day dinner","Food & drink","Check first","Choose based on confirmed openings. Keep a hotel restaurant as a backup.","Ginza restaurants"]
- ]},
- {date:"2027-01-02",short:"Ginza & Haneda",title:"One more morning in Ginza",areas:["Ginza","Tsukiji","Tokyo Station","Haneda"],summary:"One final shopping stop, then leave a comfortable airport buffer.",items:[
- ["09:30","Breakfast in Ginza","Food & drink","Planned","Keep breakfast close to the hotel.","Mitsui Garden Hotel Ginza Tsukiji"],
- ["11:00","Ginza Itoya","Shopping","Optional","One last store if holiday hours work. Ginza Loft is an alternative."],
- ["13:30","Collect bags & leave for Haneda","Travel","Planned","Build in transfer time and aim for around 15:00 at Haneda.","Mitsui Garden Hotel Ginza Tsukiji"],
- ["18:00","Haneda departure","Travel","Booked","Return flight. Confirm the terminal from your booking.","Haneda Airport"]
- ]}
+ {
+  "date": "2026-12-25",
+  "short": "Ginza",
+  "title": "Ginza, Harajuku & Shiba Park",
+  "areas": [
+   "Ginza",
+   "Tsukiji",
+   "Harajuku",
+   "Shiba Park"
+  ],
+  "summary": "Ginza, Harajuku & Shiba Park",
+  "items": [
+   [
+    "05:05",
+    "Haneda arrival",
+    "Travel",
+    "Booked",
+    "Land at Haneda. Allow time for immigration, bags and the transfer.",
+    "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "06:25",
+    "Haneda to the hotel",
+    "Travel",
+    "Planned",
+    "Head out once you have your bags. Allow 45–60 min door to door. Take an airport train serving Higashi-ginza, then walk from Exit 6. The departure time is an estimate after landing and immigration.",
+    "https://www.google.com/maps/dir/?api=1&origin=Haneda+Airport&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "07:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "07:30",
+    "Rest at the hotel",
+    "Break",
+    "Planned",
+    "Rest for about an hour after reaching the hotel. The room is booked from Dec 24 for early access.",
+    "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Ginza%20Tsukiji%20Japan",
+    "",
+    "08:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "08:30",
+    "Walk to Tsukiji Outer Market",
+    "Travel",
+    "Planned",
+    "Allow about 10–15 minutes on foot from the hotel.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Maguroya+Kurogin+Tsukiji+Main+Shop&travelmode=walking",
+    "",
+    "08:45",
+    "",
+    "",
+    ""
+   ],
+   [
+    "08:45",
+    "Maguroya Kurogin Tsukiji Honten",
+    "Food & drink",
+    "Planned",
+    "Breakfast of tuna sushi and/or sashimi. The shop is in the website food list. The market listing gives opening around 8:00–8:30 AM until 12:30 PM, while stocks last. Allow for a possible queue and check holiday updates.",
+    "https://www.google.com/maps/search/?api=1&query=Maguroya+Kurogin+Tsukiji+Honten+4-10-12+Tsukiji+Tokyo",
+    "",
+    "09:45",
+    "",
+    "",
+    ""
+   ],
+   [
+    "09:45",
+    "Walk to Ginza shopping",
+    "Travel",
+    "Planned",
+    "Walk from Tsukiji toward Ginza; allow about 10–15 minutes.",
+    "https://www.google.com/maps/dir/?api=1&origin=Maguroya+Kurogin+Tsukiji+Main+Shop&destination=Uniqlo+Ginza+Flagship+Store&travelmode=walking",
+    "",
+    "10:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:00",
+    "Ginza shopping",
+    "Shopping",
+    "Planned",
+    "Spend a solid morning shopping. Uniqlo Ginza, Ginza Loft, Don Quijote Ginza Honkan and nearby stores are options. Some shops may open closer to 11:00, so use the earlier time for walking or stores that are open.",
+    "https://www.google.com/maps/search/?api=1&query=Uniqlo+Ginza+Flagship+Store+Ginza+Loft+Don+Quijote+Ginza",
+    "",
+    "12:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:30",
+    "Ginza to Harajuku",
+    "Travel",
+    "Planned",
+    "Allow about 25–30 minutes by transit, including station walks and transfers.",
+    "https://www.google.com/maps/dir/?api=1&origin=Ginza+Tokyo&destination=Harajuku+Station+Tokyo&travelmode=transit",
+    "",
+    "13:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:00",
+    "Lunch bite in Harajuku",
+    "Food & drink",
+    "Planned",
+    "Choose a quick lunch in the Harajuku shopping area. Keep it flexible so you have time for the shops.",
+    "https://www.google.com/maps/search/?api=1&query=restaurants+Harajuku+Tokyo",
+    "",
+    "14:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:00",
+    "Harajuku shopping",
+    "Shopping",
+    "Planned",
+    "Continue shopping around Harajuku. Website-list options include 9090 Tokyo, Levi’s Harajuku for embroidery, B-SIDE LABEL and Kiddy Land. Check embroidery availability in store.",
+    "https://www.google.com/maps/search/?api=1&query=9090+Tokyo+Harajuku+Levis+Harajuku+Store",
+    "",
+    "16:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16:00",
+    "Harajuku to Shiba Park",
+    "Travel",
+    "Planned",
+    "Allow about 25–30 minutes by transit and on foot.",
+    "https://www.google.com/maps/dir/?api=1&origin=Harajuku+Station+Tokyo&destination=Tokyo+Christmas+Market+Shiba+Park&travelmode=transit",
+    "",
+    "16:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16:30",
+    "Tokyo Christmas Market at Shiba Park",
+    "Sightseeing",
+    "Optional",
+    "Christmas-village style stop with lights, food stalls and market stands. The 2026 market runs through Dec 25. Check the official site and arrange entry tickets in advance if needed.",
+    "https://www.google.com/maps/search/?api=1&query=Tokyo+Christmas+Market+Shiba+Park+Onarimon+Station",
+    "",
+    "19:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:30",
+    "Shiba Park to the hotel area",
+    "Travel",
+    "Planned",
+    "Allow about 20–30 minutes by transit or taxi, depending on crowds and route.",
+    "https://www.google.com/maps/dir/?api=1&origin=Tokyo+Christmas+Market+Shiba+Park&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "20:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "20:00",
+    "Open evening near the hotel",
+    "Break",
+    "Optional",
+    "Leave this three-hour block open for dinner, a nearby stroll or rest, depending on energy. No activity is committed.",
+    "https://www.google.com/maps/search/?api=1&query=restaurants+near+Mitsui+Garden+Hotel+Ginza+Tsukiji",
+    "",
+    "23:00",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "short": "Shinjuku",
+  "title": "Shinjuku",
+  "areas": [
+   "Shinjuku",
+   "Yoyogi"
+  ],
+  "summary": "Shinjuku",
+  "items": [
+   [
+    "10:00",
+    "Slow morning at the hotel",
+    "Break",
+    "Optional",
+    "Breakfast and downtime in Ginza before heading to Shinjuku.",
+    "",
+    "",
+    "11:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:30",
+    "Hotel to Yoyogi / Shinjuku",
+    "Travel",
+    "Planned",
+    "Allow about 35–45 minutes door to door, including station walks and transfers.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Udonya+Shimbori+Tokyo&travelmode=transit",
+    "",
+    "12:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:15",
+    "Udonya Shimbori",
+    "Food & drink",
+    "Check first",
+    "Alternative to Fuunji. Current listings show Saturday lunch hours 11:30 AM–3:30 PM, with the shop about 3 minutes from Yoyogi Station East Exit. Allow queue time. Confirm year-end hours closer to the date.",
+    "https://www.google.com/maps/search/?api=1&query=Udonya+Shimbori+5-23-9+Sendagaya+Tokyo",
+    "",
+    "14:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:00",
+    "Walk toward BicCamera Shinjuku West",
+    "Travel",
+    "Planned",
+    "Walk or use a short local transit hop depending on your route and how long lunch takes.",
+    "https://www.google.com/maps/dir/?api=1&origin=Udonya+Shimbori+Tokyo&destination=BicCamera+Shinjuku+West+Store&travelmode=walking",
+    "",
+    "14:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:15",
+    "BicCamera Shinjuku West",
+    "Shopping",
+    "Optional",
+    "Browse electronics, cameras and travel gear. Keep or shorten this based on how much time you want for Kabukicho.",
+    "https://www.google.com/maps/search/?api=1&query=BicCamera+Shinjuku+West+Store",
+    "",
+    "15:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:30",
+    "Junky Special or 2nd Street Shinjuku 2",
+    "Shopping",
+    "Optional",
+    "Choose one for denim and secondhand shopping, or continue at BicCamera if that is more useful.",
+    "https://www.google.com/maps/search/?api=1&query=Junky+Special+Shinjuku+2nd+Street+Shinjuku+2",
+    "",
+    "16:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16:30",
+    "Sit-down break in Shinjuku",
+    "Break",
+    "Optional",
+    "Take a café break before spending more time around Kabukicho.",
+    "",
+    "",
+    "17:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "17:00",
+    "Kabukicho walk",
+    "Sightseeing",
+    "Planned",
+    "Spend a longer block walking around Kabukicho. Include the Godzilla Head and nearby streets; keep the pace flexible.",
+    "https://www.google.com/maps/search/?api=1&query=Kabukicho+Godzilla+Head+Shinjuku+Tokyo",
+    "",
+    "19:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:00",
+    "Omoide Yokocho (Piss Alley) dinner",
+    "Food & drink",
+    "Planned",
+    "Have yakitori and drinks in the alley. Doroyama remains a sit-down alternative if you decide you want a full restaurant meal.",
+    "https://www.google.com/maps/search/?api=1&query=Omoide+Yokocho+Shinjuku+Tokyo",
+    "",
+    "20:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "20:30",
+    "BAR CROSSING",
+    "Nightlife",
+    "Optional",
+    "Cocktail stop on the west side of Shinjuku. Current Saturday listing shows 6:00 PM–3:00 AM; the bar specializes in pisco, cognac and whisky. Confirm holiday hours and address before going.",
+    "https://www.google.com/maps/search/?api=1&query=BAR+CROSSING+7-22-29+Nishi-Shinjuku+Tokyo",
+    "",
+    "21:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "21:45",
+    "Shinjuku Golden-Gai",
+    "Nightlife",
+    "Optional",
+    "Continue into Kabukicho for the tiny bars and alley atmosphere. Many bars open around 8 PM, but individual hours and cover charges vary. Stay as late as you like; check the last train before leaving or plan on a taxi.",
+    "https://www.google.com/maps/search/?api=1&query=Shinjuku+Golden-Gai+Tokyo",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Late return to the hotel",
+    "Travel",
+    "Optional",
+    "Return when you are ready. Check the last train for your route; if service has ended, take a taxi.",
+    "https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Golden-Gai&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "short": "Kawagoe",
+  "title": "Kawagoe",
+  "areas": [
+   "Kawagoe",
+   "Yurakucho",
+   "Ginza"
+  ],
+  "summary": "Kawagoe",
+  "items": [
+   [
+    "09:00",
+    "Train to Kawagoe",
+    "Travel",
+    "Planned",
+    "Walk to Ginza Station or use a live route to Ikebukuro, then take a Tobu Tojo Line express to Kawagoe. The express is about 30 min. Budget 80–90 min total with the Tokyo leg and a bus or walk into the old town.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Toki+no+Kane+Kawagoe&travelmode=transit",
+    "",
+    "10:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:30",
+    "Kawagoe old town",
+    "Sightseeing",
+    "Planned",
+    "Walk Kurazukuri Street past the Time Bell and Candy Alley.",
+    "https://www.google.com/maps/search/?api=1&query=Kurazukuri%20Street%20Kawagoe%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:45",
+    "Kawagoe Festival Museum",
+    "Sightseeing",
+    "Optional",
+    "A compact indoor stop with real festival floats and a short film; the museum says a visit takes about 30 minutes. October–March hours are 9:30 AM–5:30 PM. It is normally closed Dec 29–Jan 1, so it should be open Dec 27. Use this instead of some old-town wandering.",
+    "https://www.google.com/maps/search/?api=1&query=Kawagoe+Festival+Museum+1-1-10+Motomachi+Kawagoe",
+    "",
+    "11:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:45",
+    "Kawagoe Castle Honmaru Goten",
+    "Sightseeing",
+    "Optional",
+    "Visit the surviving palace building of Kawagoe Castle. Allow about 30–40 minutes; it is roughly a 10-minute walk from the warehouse district. It is scheduled to close Dec 28–Jan 4, so it should be open on Dec 27. Choose this or the Festival Museum if you want a history stop, rather than trying to fit both.",
+    "https://www.google.com/maps/search/?api=1&query=Kawagoe+Castle+Honmaru+Goten+10-1+Kuruwamachi+Kawagoe",
+    "",
+    "11:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:30",
+    "Woodworks Kawagoe",
+    "Shopping",
+    "Check first",
+    "Get custom chopsticks if the shop is open and timing works.",
+    "https://www.google.com/maps/search/?api=1&query=Wood%20Works%20Kawagoe%20%E5%94%90%E6%9C%A8%E6%9C%A8%E5%B7%A5%2014-3%20Saiwaicho%20Kawagoe%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:45",
+    "Lunch & sweet-potato snack",
+    "Food & drink",
+    "Optional",
+    "Pick something along the old-town route, then head back to Tokyo.",
+    "https://www.google.com/maps/search/?api=1&query=Kashiya%20Yokocho%20Kawagoe%20Japan",
+    "",
+    "13:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:40",
+    "Kawagoe to the hotel",
+    "Travel",
+    "Planned",
+    "Bus or walk to Kawagoe Station, then Tobu Tojo Line to Ikebukuro and onward to Ginza. Allow 80–95 min from the old town.",
+    "https://www.google.com/maps/dir/?api=1&origin=Toki+no+Kane+Kawagoe&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "15:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:15",
+    "Hotel break before dinner",
+    "Break",
+    "Planned",
+    "Rest after Kawagoe and drop off your chopsticks before dinner.",
+    "",
+    "",
+    "17:40",
+    "",
+    "",
+    ""
+   ],
+   [
+    "17:40",
+    "Walk from hotel to Ramu-chan Yurakucho",
+    "Travel",
+    "Planned",
+    "Walk about 20–30 minutes via Ginza and Yurakucho.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Taishu+Jingisukan+Sakaba+Ramu-chan+Yurakucho%2C+3-6-15+Marunouchi%2C+Chiyoda+City%2C+Tokyo&travelmode=walking",
+    "",
+    "18:10",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:30",
+    "Ramu-chan Yurakucho",
+    "Food & drink",
+    "Check first",
+    "Try salt-aged lamb shoulder and grill it at the table. Each table has a self-pour highball tower. Highballs are ¥660 per person for 60 minutes, with ice and lemon. Allow 60–90 minutes and confirm hours or reserve.",
+    "https://www.google.com/maps/search/?api=1&query=Taishu+Jingisukan+Sakaba+Ramu-chan+Yurakucho%2C+3-6-15+Marunouchi%2C+Chiyoda+City%2C+Tokyo",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "short": "Asakusa & Ueno",
+  "title": "Asakusa & Ueno",
+  "areas": [
+   "Asakusa",
+   "Ueno",
+   "Ginza"
+  ],
+  "summary": "Asakusa & Ueno",
+  "items": [
+   [
+    "12:15",
+    "Hotel break & change",
+    "Break",
+    "Planned",
+    "Change at the hotel before heading to Asakusa for the afternoon.",
+    "",
+    "",
+    "12:55",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:55",
+    "Hotel to The Gate Hotel Kaminarimon",
+    "Travel",
+    "Planned",
+    "Take the Asakusa Line from Higashi-ginza to Asakusa. Walk to the hotel and take the elevator to the 13th floor.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=THE+GATE+HOTEL+Kaminarimon+by+HULIC%2C+Asakusa%2C+Tokyo&travelmode=transit",
+    "",
+    "13:50",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:00",
+    "R Restaurant & Bar at The Gate Hotel Kaminarimon",
+    "Food & drink",
+    "Booked",
+    "TableCheck reservation for two at 14:00 JST, 13F. Planned departure at 14:45. Mention your timing when seated.",
+    "https://www.google.com/maps/search/?api=1&query=THE+GATE+HOTEL+Kaminarimon+by+HULIC%2C+Asakusa%2C+Tokyo",
+    "",
+    "14:45",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:45",
+    "Walk toward the Sumida River",
+    "Travel",
+    "Planned",
+    "Allow 25 minutes from the restaurant to the riverside near Kototoi Bridge.",
+    "https://www.google.com/maps/dir/?api=1&origin=THE+GATE+HOTEL+Kaminarimon+by+HULIC%2C+Asakusa%2C+Tokyo&destination=Kototoi+Bridge%2C+Tokyo&travelmode=walking",
+    "",
+    "15:10",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:15",
+    "Sumida River walk",
+    "Sightseeing",
+    "Planned",
+    "Take a walk along the river before dinner in Ueno.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "17:00",
+    "Asakusa café or neighborhood walk",
+    "Break",
+    "Optional",
+    "If you have time, sit down in Asakusa or take a short walk. Leave for Ueno by 18:10.",
+    "",
+    "",
+    "18:10",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:10",
+    "Asakusa to Sushi Jinsei",
+    "Travel",
+    "Planned",
+    "Allow 30–40 min including the walk to the station, Ginza Line to Ueno, and finding the elevator. Sushi Jinsei is on the 8th floor at 6-14-7 Ueno.",
+    "https://www.google.com/maps/dir/?api=1&origin=Asakusa+Station+Tokyo+Metro+Ginza+Line&destination=Sushi+Jinsei+Ueno+6-14-7+Ueno+Tokyo&travelmode=transit",
+    "",
+    "18:50",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:00",
+    "Sushi Jinsei",
+    "Food & drink",
+    "Booked",
+    "19:00 JST reservation. 8F, Delicious Plaza, 6-14-7 Ueno. The restaurant is near Ueno Station’s Hirokoji Exit and subway Exit 5b.",
+    "https://www.google.com/maps/search/?api=1&query=Sushi%20Jinsei%20Ueno%206-14-7%20Ueno%20Tokyo%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "short": "Yokohama",
+  "title": "Yokohama",
+  "areas": [
+   "Yokohama",
+   "Ginza",
+   "Azabudai",
+   "Roppongi",
+   "Shibuya"
+  ],
+  "summary": "Choose one evening route: nearby Ginza, Roppongi/Azabudai, or Shibuya. These are optional recommendations, not a sequence to do all at once.",
+  "items": [
+   [
+    "08:45",
+    "Hotel to Yokohama waterfront",
+    "Travel",
+    "Planned",
+    "Walk to Shimbashi, take JR to Yokohama, then change to the Minatomirai Line for Motomachi-Chūkagai. Allow 60–75 min with transfers and the park walk.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Yamashita+Park+Yokohama&travelmode=transit",
+    "",
+    "10:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:00",
+    "Yamashita Park & Osanbashi Pier",
+    "Sightseeing",
+    "Planned",
+    "Start at the waterfront. Take the pier rooftop for the Minato Mirai view.",
+    "https://www.google.com/maps/search/?api=1&query=Yamashita%20Park%20Yokohama%20Japan",
+    "",
+    "10:55",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:55",
+    "Walk from the pier to Chinatown",
+    "Travel",
+    "Planned",
+    "Allow 15–20 min to reach Yokohama Bazaar near Kanteibyo.",
+    "https://www.google.com/maps/dir/?api=1&origin=Osanbashi+Pier&destination=Yokohama+Bazaar+166+Yamashitacho&travelmode=walking",
+    "",
+    "11:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:15",
+    "Ding Zuyin at Yokohama Bazaar",
+    "Shopping",
+    "Check first",
+    "First floor, 166 Yamashitacho, across from Kanteibyo. Confirm the engraver’s Dec 29 hours and turnaround via the Instagram profile.",
+    "https://www.google.com/maps/search/?api=1&query=Yokohama%20Bazaar%20%E6%A8%AA%E6%BF%B1%E3%83%90%E3%82%B6%E3%83%BC%E3%83%AB%20166%20Yamashitacho%20Yokohama%20Japan",
+    "",
+    "11:40",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:50",
+    "Houtenkaku Shinkan",
+    "Food & drink",
+    "Planned",
+    "Share pan-fried soup dumplings. Try pork and seafood.",
+    "https://www.google.com/maps/search/?api=1&query=%E9%B5%AC%E5%A4%A9%E9%96%A3%20%E6%96%B0%E9%A4%A8%20192-15%20Yamashitacho%20Yokohama%20Japan",
+    "",
+    "12:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:40",
+    "Kyōkarō Honkan",
+    "Food & drink",
+    "Planned",
+    "Share Sichuan mapo tofu and knife-cut dan dan noodles. Pick up a Douhatsu egg tart if you have room.",
+    "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%8F%AF%E6%A8%93%20%E6%9C%AC%E9%A4%A8%20138%20Yamashitacho%20Yokohama%20Japan",
+    "",
+    "13:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:30",
+    "Walk to Red Brick Warehouse",
+    "Travel",
+    "Optional",
+    "Allow 20–25 min from the lunch stop. Skip this walk if you need time to collect the engraving.",
+    "https://www.google.com/maps/dir/?api=1&origin=%E4%BA%AC%E8%8F%AF%E6%A8%93+%E6%9C%AC%E9%A4%A8+138+Yamashitacho+Yokohama&destination=Yokohama+Red+Brick+Warehouse&travelmode=walking",
+    "",
+    "13:55",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:55",
+    "Yokohama Red Brick Warehouse",
+    "Sightseeing",
+    "Optional",
+    "Browse the shops or skate briefly. If the engraving runs long, swap this stop for a café break or head straight to the train.",
+    "https://www.google.com/maps/search/?api=1&query=Yokohama%20Red%20Brick%20Warehouse%201-1%20Shinko%20Yokohama%20Japan",
+    "",
+    "14:40",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:45",
+    "Yokohama to the hotel",
+    "Travel",
+    "Planned",
+    "Walk to Bashamichi, take the Minatomirai Line to Yokohama, then JR to Shimbashi. If you finish in Chinatown, start at Motomachi-Chūkagai instead.",
+    "https://www.google.com/maps/dir/?api=1&origin=Yokohama+Red+Brick+Warehouse&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "16:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16:00",
+    "Hotel break after Yokohama",
+    "Break",
+    "Planned",
+    "Drop off purchases and rest before deciding on dinner in Tokyo.",
+    "",
+    "",
+    "17:45",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Ginza Kagari Honten",
+    "Food & drink",
+    "Optional",
+    "Saved-list ramen dinner near the hotel: creamy chicken paitan. Current listings show service until about 9:30 PM; it is popular, does not take reservations, and year-end hours may differ.",
+    "https://www.google.com/maps/search/?api=1&query=Ginza+Kagari+Honten+6-4-12+Ginza+Tokyo",
+    "",
+    "19:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Tokyo Yakiniku Inoue Ginza",
+    "Food & drink",
+    "Optional",
+    "Saved-list higher-budget dinner choice. Current listings show weekday dinner 5–11 PM with reservations available. Check Dec 29 hours and reserve if choosing this.",
+    "https://www.google.com/maps/search/?api=1&query=Tokyo+Yakiniku+Inoue+Ginza+1-6-6+Ginza+Tokyo",
+    "",
+    "20:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Sapporo Black Label THE BAR Ginza",
+    "Food & drink",
+    "Optional",
+    "Saved-list quick stop for a standing beer tasting and Ginza sandwich. Current listed Tuesday hours run until 10 PM.",
+    "https://www.google.com/maps/search/?api=1&query=Sapporo+Draft+Beer+Black+Label+THE+BAR+Ginza",
+    "",
+    "19:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "teamLab Borderless, Azabudai Hills",
+    "Sightseeing",
+    "Optional",
+    "Saved-list immersive digital art option near Roppongi. On Dec 29 the official calendar lists extended hours until 10 PM, with last entry at 9 PM; ticket calendar starts at ¥4,800. Choose this if you want an activity-focused night.",
+    "https://www.google.com/maps/search/?api=1&query=teamLab+Borderless+Azabudai+Hills+Tokyo",
+    "",
+    "21:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Tokyo City View, Roppongi Hills",
+    "Sightseeing",
+    "Optional",
+    "Roppongi skyline alternative to teamLab. Official hours are 10 AM–10 PM, last admission 9:30 PM. The Roppongi Christmas illuminations end Dec 25, so this is the better Roppongi night option for Dec 29.",
+    "https://www.google.com/maps/search/?api=1&query=Tokyo+City+View+Roppongi+Hills+Mori+Tower",
+    "",
+    "20:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Narukiyo Shibuya",
+    "Food & drink",
+    "Optional",
+    "Outside-Ginza dinner option from your saved list. Current listing shows Tuesday dinner service 6 PM–midnight. Your saved note says the chef may choose the meal, but I have not verified that; check the menu and year-end hours.",
+    "https://www.google.com/maps/search/?api=1&query=Narukiyo+2-7-14+Shibuya+Tokyo",
+    "",
+    "20:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:00",
+    "Ginza Music Bar",
+    "Nightlife",
+    "Optional",
+    "Saved-list vinyl listening bar for an easy Ginza night. Official hours list Tuesday 7 PM–4 AM.",
+    "https://www.google.com/maps/search/?api=1&query=Ginza+Music+Bar+7-8-13+Ginza+Tokyo",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "20:00",
+    "INC Cocktails Shibuya",
+    "Nightlife",
+    "Optional",
+    "Pair with Narukiyo if choosing the Shibuya route. The official site lists hours 6 PM–2 AM and a cocktail/listening-bar atmosphere. This adds a trip across town after a day in Yokohama.",
+    "https://www.google.com/maps/search/?api=1&query=INC+Cocktails+1-5-6+Shibuya+Tokyo",
+    "",
+    "22:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "21:00",
+    "Ginza Sand",
+    "Food & drink",
+    "Optional",
+    "Saved TikTok pick for a late katsu sandwich, including beef filet. Takeout window only, no seating; current listings show Tuesday 5 PM–3 AM. Better as a snack to take away than a sit-down dinner.",
+    "https://www.google.com/maps/search/?api=1&query=Ginza+Sand+7-6-4+Ginza+Tokyo",
+    "",
+    "21:30",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "short": "Meiji Shrine & Skytree",
+  "title": "Meiji Shrine & Skytree",
+  "areas": [
+   "Meiji Shrine",
+   "Harajuku",
+   "Shibuya",
+   "Oshiage"
+  ],
+  "summary": "Meiji Shrine & Skytree",
+  "items": [
+   [
+    "09:30",
+    "Hotel to Meiji Shrine",
+    "Travel",
+    "Planned",
+    "Take the train to Harajuku/Meiji-jingumae and walk to the shrine entrance. Allow about 40–45 minutes door to door.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Meiji+Jingu+Harajuku+Entrance&travelmode=transit",
+    "",
+    "10:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:15",
+    "Meiji Shrine",
+    "Sightseeing",
+    "Planned",
+    "Walk the forest approach and visit the main shrine. Meiji Jingu is open daily and in December closes at 4:00 PM, so this morning visit leaves a comfortable margin.",
+    "https://www.google.com/maps/search/?api=1&query=Meiji+Jingu+Tokyo",
+    "",
+    "12:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:15",
+    "Mori no Terrace café",
+    "Food & drink",
+    "Optional",
+    "Café by the Harajuku-side shrine entrance, with coffee, tea, cakes and sandwiches. Official hours start at 9:00 AM and end with the shrine gate closing; confirm year-end service.",
+    "https://www.google.com/maps/search/?api=1&query=Mori+no+Terrace+Meiji+Jingu+Tokyo",
+    "",
+    "12:45",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:45",
+    "Lunch in Harajuku / Omotesando",
+    "Food & drink",
+    "Planned",
+    "Choose a savory lunch nearby. Saved-list alternative: Gyukatsu Motomura Shibuya, where beef cutlet is finished on a hot stone at the table; it is south of Harajuku, so allow for the detour.",
+    "https://www.google.com/maps/search/?api=1&query=restaurants+Harajuku+Omotesando+Tokyo",
+    "",
+    "14:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:45",
+    "Gyukatsu Motomura Shibuya Branch",
+    "Food & drink",
+    "Optional",
+    "Saved-list lunch alternative: medium-rare beef cutlet served with a hot stone to sear each piece. Official listing shows 11:00 AM–10:00 PM; check for year-end changes and queues. If you choose this, take the direct Hanzomon Line from Shibuya toward Oshiage afterward.",
+    "https://www.google.com/maps/search/?api=1&query=Gyukatsu+Motomura+Shibuya+3-18-10+Shibuya+Tokyo",
+    "",
+    "14:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:00",
+    "I’m donut? Harajuku",
+    "Food & drink",
+    "Optional",
+    "New nearby sweet stop for soft nama doughnuts; expect a possible queue. Current listings show daytime service, but check Dec 30 hours and sell-outs.",
+    "https://www.google.com/maps/search/?api=1&query=Im+donut+Harajuku+1-14-24+Jingumae+Tokyo",
+    "",
+    "15:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:00",
+    "Harajuku / Shibuya to Oshiage",
+    "Travel",
+    "Planned",
+    "Allow up to an hour for station walks and transfers. If lunch is at Gyukatsu Motomura Shibuya, the Hanzomon Line gives a direct route to Oshiage.",
+    "https://www.google.com/maps/dir/?api=1&origin=Harajuku+Station+Tokyo&destination=Oshiage+Station+Tokyo+Skytree&travelmode=transit",
+    "",
+    "16:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "16:00",
+    "Tokyo Solamachi",
+    "Shopping",
+    "Optional",
+    "Browse the shops, including the saved Donguri Republic Ghibli shop, and get a snack or café stop before the booked tower entry. Keep this flexible based on how long lunch and travel take.",
+    "https://www.google.com/maps/search/?api=1&query=Tokyo+Solamachi+Oshiage+Japan",
+    "",
+    "18:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:30",
+    "Skytree arrival buffer",
+    "Break",
+    "Planned",
+    "Be near the tower entrance by 6:30 PM. Allow time to find the correct boarding area and have tickets ready.",
+    "",
+    "",
+    "19:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:00",
+    "Tokyo Skytree",
+    "Sightseeing",
+    "Booked",
+    "Booked entry window is 7:00–7:29 PM. Enter near 7:00 and head to the restaurant for the 7:30 PM table.",
+    "https://www.google.com/maps/search/?api=1&query=Tokyo+Skytree+Oshiage+Tokyo",
+    "",
+    "19:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "19:30",
+    "Sky Restaurant 634",
+    "Food & drink",
+    "Booked",
+    "Dinner for two.",
+    "https://www.google.com/maps/search/?api=1&query=Sky+Restaurant+634+Tokyo+Skytree+1-1-2+Oshiage+Tokyo",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "21:30",
+    "Oshiage to the hotel",
+    "Travel",
+    "Optional",
+    "Timing depends on dinner. The Toei Asakusa Line connects Oshiage and Higashi-ginza.",
+    "https://www.google.com/maps/dir/?api=1&origin=Tokyo+Skytree&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=transit",
+    "",
+    "22:15",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "short": "New Year’s Eve",
+  "title": "New Year’s Eve",
+  "areas": [
+   "Tsukiji",
+   "Shibuya",
+   "Ginza",
+   "Yurakucho",
+   "Zojoji"
+  ],
+  "summary": "New Year’s Eve",
+  "items": [
+   [
+    "11:20",
+    "Walk to Tsukiji Outer Market",
+    "Travel",
+    "Tentative",
+    "Allow 5–10 min from the hotel.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Tsukiji+Outer+Market&travelmode=walking",
+    "",
+    "11:30",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:30",
+    "Tsukiji Outer Market",
+    "Food & drink",
+    "Tentative",
+    "Try Maguroya Kurogin or Kasagawa Seafood Bowls if their holiday hours fit. Arrive on the early side.",
+    "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Outer%20Market%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:45",
+    "Hotel break",
+    "Break",
+    "Tentative",
+    "Reset after lunch. If you book Shibuya Sky at 15:15, leave the hotel by 14:15 and allow time for the Ginza Line, the station walk, and entry.",
+    "",
+    "",
+    "14:15",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:15",
+    "Optional Shibuya transfer",
+    "Travel",
+    "Tentative",
+    "Use only if going to Shibuya Sky. Allow up to 55 min from the hotel to the entrance. If you go, return toward Ginza by about 17:45 for dinner.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=SHIBUYA+SKY&travelmode=transit",
+    "",
+    "15:10",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:15",
+    "Skyline if you missed Shibuya Sky",
+    "Sightseeing",
+    "Tentative",
+    "Check short holiday hours and book if needed.",
+    "https://www.google.com/maps/search/?api=1&query=Shibuya%20Sky%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:30",
+    "Dinner near Ginza or Yurakucho",
+    "Food & drink",
+    "Tentative",
+    "Choose somewhere with confirmed New Year’s Eve hours. The Yurakucho izakaya alley is one candidate.",
+    "https://www.google.com/maps/search/?api=1&query=Yurakucho%20Sanchoku%20Inshokugai%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "20:00",
+    "Hotel downtime before midnight",
+    "Break",
+    "Tentative",
+    "Return after dinner for a long break. Skip the late outing if everyone is tired.",
+    "",
+    "",
+    "22:35",
+    "",
+    "",
+    ""
+   ],
+   [
+    "22:45",
+    "Optional trip to Zojo-ji",
+    "Travel",
+    "Tentative",
+    "Allow about 35–40 min with the late-night walk and crowds. Check holiday service and the trip back before leaving.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Zojo-ji+Tokyo&travelmode=walking",
+    "",
+    "23:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "23:30",
+    "Optional New Year temple visit",
+    "Sightseeing",
+    "Tentative",
+    "Zojo-ji is a saved candidate. Check the 2026 schedule and return transport.",
+    "https://www.google.com/maps/search/?api=1&query=Zojo-ji%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "short": "New Year’s Day",
+  "title": "New Year’s Day",
+  "areas": [
+   "Ginza",
+   "Shimbashi"
+  ],
+  "summary": "New Year’s Day",
+  "items": [
+   [
+    "10:30",
+    "Breakfast near the hotel",
+    "Food & drink",
+    "Tentative",
+    "Start with the hotel or a café you confirm is open.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "12:35",
+    "Walk toward Karasumori Shrine",
+    "Travel",
+    "Tentative",
+    "Allow roughly 20–25 min to walk from the hotel toward Shimbashi.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Karasumori+Shrine&travelmode=walking",
+    "",
+    "13:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:00",
+    "Karasumori Shrine & Ginza walk",
+    "Sightseeing",
+    "Tentative",
+    "A small shrine in the saved list. Allow for hatsumode crowds and change course if the line is long.",
+    "https://www.google.com/maps/search/?api=1&query=Karasumori%20Shrine%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:30",
+    "Hotel rest or open time",
+    "Break",
+    "Tentative",
+    "Return to Ginza at your own pace. Leave the afternoon open around holiday queues and closures.",
+    "",
+    "",
+    "17:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "17:30",
+    "Flexible New Year’s Day dinner",
+    "Food & drink",
+    "Tentative",
+    "Choose based on confirmed openings. Keep a hotel restaurant as a backup.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "short": "Ginza & Haneda",
+  "title": "Ginza & Haneda",
+  "areas": [
+   "Ginza",
+   "Tsukiji",
+   "Haneda"
+  ],
+  "summary": "Ginza & Haneda",
+  "items": [
+   [
+    "09:30",
+    "Breakfast in Ginza",
+    "Food & drink",
+    "Planned",
+    "Keep breakfast close to the hotel.",
+    "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Ginza%20Tsukiji%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "10:45",
+    "Walk to Ginza Itoya",
+    "Travel",
+    "Optional",
+    "Allow about 15 min. Keep shopping close to the hotel this morning.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Ginza+Itoya&travelmode=walking",
+    "",
+    "11:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11:00",
+    "Ginza Itoya",
+    "Shopping",
+    "Optional",
+    "One last store if holiday hours work. Ginza Loft is an alternative.",
+    "https://www.google.com/maps/search/?api=1&query=Ginza%20Itoya%20Ginza%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:05",
+    "Walk back to the hotel",
+    "Travel",
+    "Planned",
+    "Leave time to get back to Tsukiji before collecting bags.",
+    "https://www.google.com/maps/dir/?api=1&origin=Ginza+Itoya&destination=Mitsui+Garden+Hotel+Ginza+Tsukiji&travelmode=walking",
+    "",
+    "13:25",
+    "",
+    "",
+    ""
+   ],
+   [
+    "13:30",
+    "Collect bags & leave for Haneda",
+    "Travel",
+    "Planned",
+    "Pick up bags at the hotel. Be ready to leave by 14:00 for the airport.",
+    "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Ginza%20Tsukiji%20Japan",
+    "",
+    "14:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "14:00",
+    "Hotel to Haneda",
+    "Travel",
+    "Planned",
+    "Budget up to 60 min with luggage and waits. Walk to Higashi-ginza and take a train that serves Haneda. Check the terminal against your booking before you go.",
+    "https://www.google.com/maps/dir/?api=1&origin=Mitsui+Garden+Hotel+Ginza+Tsukiji&destination=Haneda+Airport&travelmode=transit",
+    "",
+    "15:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "15:00",
+    "Airport check-in, security and boarding",
+    "Break",
+    "Planned",
+    "Target airport arrival around 15:00 for the 18:00 flight. Allow the full three-hour planning buffer for holiday lines and your airline’s boarding cutoff.",
+    "",
+    "",
+    "18:00",
+    "",
+    "",
+    ""
+   ],
+   [
+    "18:00",
+    "Haneda departure",
+    "Travel",
+    "Booked",
+    "Return flight. Confirm the terminal from your booking.",
+    "https://www.google.com/maps/search/?api=1&query=Haneda%20Airport%20Japan",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ }
 ];
 
 const planIdeas = [
@@ -278,113 +1607,7 @@ const tripAccess = {
 };
 
 // Estimates are door to door. The time ranges include walks, transfers, and ordinary waits.
-const tripTiming = {
- "2026-12-25": {
-  changes: {
-   "Check in, have breakfast & rest": {time:"07:30",end:"12:45",type:"Break"},
-   "Uniqlo Ginza Flagship Store": {end:"14:45"},
-   "Sembikiya dessert": {end:"16:10"},
-   "Marunouchi winter lights": {end:"18:00"}
-  },
-  blocks: [
-   ["airport-in","06:25","07:25","Haneda to the hotel","Travel","Planned","Head out once you have your bags. Allow 45–60 min door to door. Take an airport train that serves Higashi-ginza, then walk from Exit 6. The 06:25 start is an estimate after landing and immigration.","Haneda Airport",hotelBase,"transit",tripAccess.hotel],
-   ["ginza-out","13:10","13:30","Walk to Ginza shopping","Travel","Optional","Allow 15–20 min on foot from the hotel.","", "Uniqlo Ginza Flagship Store","walking"],
-   ["marunouchi-walk","16:15","16:45","Ginza to Marunouchi","Travel","Optional","Walk toward Tokyo Station and Marunouchi Naka-dori. Leave extra time if you stop along the way.","Ginza Sembikiya Main Store","Marunouchi Naka-dori Tokyo","walking"],
-   ["first-night","18:00","18:35","Return to the hotel","Travel","Optional","Walk back or use the subway if you are tired from the flight.","Marunouchi Naka-dori Tokyo",hotelBase,"walking"]
-  ]
- },
- "2026-12-26": {
-  changes: {
-   "Fuunji Shinjuku Honten": {end:"14:40",note:"Order the special tsukemen. This block includes a queue allowance. Regular lunch ends at 15:00, so use Hayashida if Fuunji’s line looks too long. Check year-end hours."}
-  },
-  blocks: [
-   ["slow-morning","10:00","12:05","Slow morning at the hotel","Break","Optional","Breakfast and downtime in Ginza before spending the rest of the day in Shinjuku."],
-   ["shinjuku-out","12:10","12:55","Hotel to Shinjuku","Travel","Planned","Walk to Ginza Station, take the Marunouchi Line to Shinjuku, then walk to Fuunji near the south exit. Allow 35–45 min door to door.","","Fuunji Shinjuku Honten","transit",tripAccess.metro],
-   ["noodle-buffer","12:55","13:30","Lunch arrival and queue buffer","Break","Planned","Get in line on arrival if needed. The noodle stop includes additional queue time."],
-   ["shinjuku-coffee","16:25","17:10","Sit-down break in Shinjuku","Break","Optional","Use a café near the shops before Kabukicho. A hotel round trip would eat up most of this break."],
-   ["shinjuku-return","22:30","23:20","Shinjuku to the hotel","Travel","Optional","Budget about 40–50 min. If you stay out later, check the last train before committing to a bar or use a taxi.","Shinjuku Golden-Gai",hotelBase,"transit",tripAccess.metro]
-  ]
- },
- "2026-12-27": {
-  changes: {
-   "Train to Kawagoe": {end:"10:30",map:"Kawagoe Station",origin:hotelBase,destination:"Toki no Kane Kawagoe",mode:"transit",url:tripAccess.tobu,note:"Walk to Ginza Station or use a live route to Ikebukuro, then take a Tobu Tojo Line express to Kawagoe. The express is about 30 min. Budget 80–90 min total with the Tokyo leg and a bus or walk into the old town."},
-   "Lunch & sweet-potato snack": {end:"13:30"}
-  },
-  blocks: [
-   ["kawagoe-return","13:40","15:15","Kawagoe to the hotel","Travel","Planned","Bus or walk to Kawagoe Station, then Tobu Tojo Line to Ikebukuro and onward to Ginza. Allow 80–95 min from the old town.","Toki no Kane Kawagoe",hotelBase,"transit",tripAccess.tobu],
-   ["kawagoe-rest","15:15","17:40","Hotel break before sushi","Break","Planned","Rest, drop off the chopsticks, and get ready for dinner."],
-   ["sushi-depart","17:40","18:25","Leave for dinner","Travel","Optional","Use this buffer once the restaurant is chosen. A Ginza table can be a short walk. Leave at the start of the block for an east-side dinner."]
-  ]
- },
- "2026-12-28": {
-  blocks: [
-   ["change","10:20","11:10","Hotel break & change","Break","Planned","Leave time to change for afternoon tea and dinner. A collared shirt or dressy sweater, tailored trousers, and comfortable dress shoes fit both stops."],
-   ["asakusa-out","11:10","11:55","Hotel to Asakusa View Hotel","Travel","Planned","Allow 35–45 min. Walk to Ginza Station, take the Ginza Line to Tawaramachi, then walk to the hotel. Find the lounge on the 28th floor.","","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","transit",tripAccess.metro],
-   ["hanabi-tea","12:00","14:15","Sky View Afternoon Tea at Hanabi","Food & drink","Check first","Optional dress-up stop at Asakusa View Hotel, 28F. Winter tea includes sweets and savory bites. Posted weekday price is ¥8,000 per person. Reserve by Dec 26 and aim for noon. Smart casual suits the setting. Leave by 14:15.","","","","https://www.tablecheck.com/ja/viewhotels-asakusa-hanabi/reserve/message"],
-   ["sumida-out","14:15","15:00","Walk toward the Sumida River","Travel","Planned","Allow 25–35 minutes to reach the riverside.","Asakusa View Hotel 3-17-1 Nishiasakusa Tokyo","Kototoi Bridge Sumida River Tokyo","walking"],
-   ["afternoon","15:15","","Sumida River walk","Sightseeing","Planned","Take a walk along the river before dinner in Ueno."],
-   ["asakusa-downtime","17:00","18:10","Asakusa café or neighborhood walk","Break","Optional","If you have time, sit down in Asakusa or take a short walk. Leave for Ueno by 18:10."],
-   ["ueno-out","18:10","18:50","Asakusa to Sushi Jinsei","Travel","Planned","Allow 30–40 min including the walk to the station, Ginza Line to Ueno, and finding the elevator. Sushi Jinsei is on the 8th floor at 6-14-7 Ueno.","Asakusa Station Tokyo Metro Ginza Line","Sushi Jinsei Ueno 6-14-7 Ueno Tokyo","transit",tripAccess.metro],
-   ["jinsei","19:00","","Sushi Jinsei","Food & drink","Booked","19:00 JST reservation. 8F, Delicious Plaza, 6-14-7 Ueno. The restaurant is near Ueno Station’s Hirokoji Exit and subway Exit 5b.","","","","https://tabelog.com/en/tokyo/A1311/A131101/13233806/"]
-  ]
- },
- "2026-12-29": {
-  changes: {
-   "Yamashita Park & Osanbashi Pier": {end:"10:55"},
-   "Ding Zuyin at Yokohama Bazaar": {end:"11:40"},
-   "Houtenkaku Shinkan": {end:"12:25"},
-   "Kyōkarō Honkan": {end:"13:25"},
-   "Yokohama Red Brick Warehouse": {end:"14:40",note:"Browse the shops or skate briefly. If the engraving runs long, swap this stop for a café break or head straight to the train."}
-  },
-  blocks: [
-   ["yokohama-out","08:45","10:00","Hotel to Yokohama waterfront","Travel","Planned","Walk to Shimbashi, take JR to Yokohama, then change to the Minatomirai Line for Motomachi-Chūkagai. Allow 60–75 min with transfers and the park walk.","","Yamashita Park Yokohama","transit",tripAccess.yokohama],
-   ["chinatown-walk","10:55","11:15","Walk from the pier to Chinatown","Travel","Planned","Allow 15–20 min to reach Yokohama Bazaar near Kanteibyo.","Osanbashi Pier","Yokohama Bazaar 166 Yamashitacho","walking"],
-   ["red-brick-walk","13:30","13:55","Walk to Red Brick Warehouse","Travel","Optional","Allow 20–25 min from the lunch stop. Skip this walk if you need time to collect the engraving.","京華樓 本館 138 Yamashitacho Yokohama","Yokohama Red Brick Warehouse","walking"],
-   ["yokohama-return","14:45","16:00","Yokohama to the hotel","Travel","Planned","Walk to Bashamichi, take the Minatomirai Line to Yokohama, then JR to Shimbashi. If you finish in Chinatown, start at Motomachi-Chūkagai instead.","Yokohama Red Brick Warehouse",hotelBase,"transit",tripAccess.yokohama],
-   ["yokohama-rest","16:00","17:45","Hotel break after Yokohama","Break","Planned","Drop off purchases and rest before deciding on dinner in Tokyo."]
-  ]
- },
- "2026-12-30": {
-  changes: {
-   "Toyosu Manyo Club": {end:"16:00",type:"Break",note:"Allow roughly 3½ hours at the spa, including lunch, lockers and changing. Leave by 16:00 for Oshiage. If you pick Saya no Yudokoro or KUDOCHI, check the replacement route to the tower."},
-   "Takagi Shrine": {end:"17:40"},
-   "Tokyo Solamachi": {end:"18:35"},
-   "Tokyo Skytree": {end:"19:25",note:"Booked entry window is 19:00–19:29. Enter near 19:00 and head up to the restaurant area for your 19:30 table."}
-  },
-  blocks: [
-   ["toyosu-out","11:30","12:30","Hotel to Toyosu Manyo Club","Travel","Planned","Walk to Shimbashi and take a Tokyo BRT service stopping at Toyosu-shijōmae. Allow 45–60 min. The train and Yurikamome connection is a fallback.","","Tokyo Toyosu Manyo Club","transit",tripAccess.toyosu],
-   ["oshiage-transfer","16:00","17:15","Toyosu to Oshiage","Travel","Planned","Budget up to 75 min. One option is Tokyo BRT to Shimbashi, then the Toei Asakusa Line to Oshiage. If traffic or changing takes longer, drop the shrine stop.","Tokyo Toyosu Manyo Club","Oshiage Station Tokyo Skytree","transit",tripAccess.metro],
-   ["skytree-buffer","18:35","19:00","Skytree arrival buffer","Break","Planned","Be near the tower entrance by 18:35. Allow time to find the correct boarding area and have the tickets ready."],
-   ["skytree-return","21:30","22:15","Oshiage to the hotel","Travel","Optional","Timing depends on dinner. The Toei Asakusa Line connects Oshiage and Higashi-ginza.","Tokyo Skytree",hotelBase,"transit",tripAccess.metro]
-  ]
- },
- "2026-12-31": {
-  blocks: [
-   ["market-out","11:20","11:30","Walk to Tsukiji Outer Market","Travel","Optional","Allow 5–10 min from the hotel.","","Tsukiji Outer Market","walking"],
-   ["eve-rest","12:45","14:15","Hotel break","Break","Planned","Reset after lunch. If you book Shibuya Sky at 15:15, leave the hotel by 14:15 and allow time for the Ginza Line, the station walk, and entry."],
-   ["eve-sky-out","14:15","15:10","Optional Shibuya transfer","Travel","Optional","Use only if going to Shibuya Sky. Allow up to 55 min from the hotel to the entrance. If you go, return toward Ginza by about 17:45 for dinner.","","SHIBUYA SKY","transit",tripAccess.metro],
-   ["midnight-rest","20:00","22:35","Hotel downtime before midnight","Break","Optional","Return after dinner for a long break. Skip the late outing if everyone is tired."],
-   ["temple-out","22:45","23:25","Optional trip to Zojo-ji","Travel","Optional","Allow about 35–40 min with the late-night walk and crowds. Check holiday service and the trip back before leaving.","","Zojo-ji Tokyo","walking"]
-  ]
- },
- "2027-01-01": {
-  blocks: [
-   ["newyear-walk","12:35","13:00","Walk toward Karasumori Shrine","Travel","Optional","Allow roughly 20–25 min to walk from the hotel toward Shimbashi.","","Karasumori Shrine","walking"],
-   ["newyear-rest","14:30","17:00","Hotel rest or open time","Break","Planned","Return to Ginza at your own pace. Leave the afternoon open around holiday queues and closures."]
-  ]
- },
- "2027-01-02": {
-  changes: {
-   "Collect bags & leave for Haneda": {end:"14:00",note:"Pick up bags at the hotel. Be ready to leave by 14:00 for the airport."}
-  },
-  blocks: [
-   ["last-shop-out","10:45","11:00","Walk to Ginza Itoya","Travel","Optional","Allow about 15 min. Keep shopping close to the hotel this morning.","","Ginza Itoya","walking"],
-   ["last-hotel-walk","13:05","13:25","Walk back to the hotel","Travel","Planned","Leave time to get back to Tsukiji before collecting bags.","Ginza Itoya",hotelBase,"walking"],
-   ["airport-out","14:00","15:00","Hotel to Haneda","Travel","Planned","Budget up to 60 min with luggage and waits. Walk to Higashi-ginza and take a train that serves Haneda. Check the terminal against your booking before you go.","","Haneda Airport","transit",tripAccess.hotel],
-   ["airport-buffer","15:00","18:00","Airport check-in, security and boarding","Break","Planned","Target airport arrival around 15:00 for the 18:00 flight. Allow the full three-hour planning buffer for holiday lines and your airline’s boarding cutoff."]
-  ]
- }
-};
+const tripTiming = {};
 
 // Nearby backups from the saved places, keyed by the stop they can cover.
 const alternatePlaces = {
