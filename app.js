@@ -6,6 +6,209 @@ const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({
 }[char]));
 const categories = ["Food & drink","Shopping","Sightseeing","Nightlife","Travel","Break","Tips"];
 const statuses = ["Planned","Booked","Optional","Check first","Tentative"];
+const reservationItems = [
+ {
+  "group": "booked",
+  "name": "Mitsui Garden Hotel Ginza Tsukiji",
+  "date": "Dec 24 – Jan 2",
+  "time": "Booked",
+  "kind": "Hotel",
+  "note": "Hotel stay includes the early Dec 25 arrival.",
+  "map": "Mitsui Garden Hotel Ginza Tsukiji, Tokyo"
+ },
+ {
+  "group": "booked",
+  "name": "Flights to and from Haneda",
+  "date": "Dec 25 & Jan 2",
+  "time": "Booked",
+  "kind": "Flights",
+  "note": "Return flight departs Haneda at 6:00 PM JST on Jan 2; confirm terminal from your booking."
+ },
+ {
+  "group": "booked",
+  "name": "R Restaurant & Bar — The Gate Hotel Kaminarimon",
+  "date": "Dec 28",
+  "time": "2:00 PM JST",
+  "kind": "Table",
+  "note": "Table for two; 13th floor.",
+  "map": "THE GATE HOTEL Kaminarimon by HULIC, Asakusa, Tokyo"
+ },
+ {
+  "group": "booked",
+  "name": "Sushi Jinsei",
+  "date": "Dec 28",
+  "time": "7:00 PM JST",
+  "kind": "Table",
+  "note": "Reservation recorded for Ueno; 8F, Delicious Plaza.",
+  "map": "Sushi Jinsei Ueno 6-14-7 Ueno Tokyo"
+ },
+ {
+  "group": "booked",
+  "name": "Tokyo Skytree",
+  "date": "Dec 30",
+  "time": "7:00–7:29 PM JST",
+  "kind": "Timed entry",
+  "note": "Entry ticket is booked.",
+  "map": "Tokyo Skytree Oshiage Tokyo"
+ },
+ {
+  "group": "booked",
+  "name": "Sky Restaurant 634",
+  "date": "Dec 30",
+  "time": "7:30 PM JST",
+  "kind": "Table",
+  "note": "Dinner for two is booked.",
+  "map": "Sky Restaurant 634 Tokyo Skytree"
+ },
+ {
+  "group": "action",
+  "name": "Tokyo Christmas Market — Shiba Park",
+  "date": "Dec 25",
+  "time": "Around 4:30 PM",
+  "kind": "Timed entry ticket",
+  "note": "Buy a timed-entry ticket for the market’s final day. Same-day entry can be restricted when crowded.",
+  "booking": "https://tokyochristmas.net/en/shiba/",
+  "bookingLabel": "Official tickets"
+ },
+ {
+  "group": "action",
+  "name": "Ramu-chan Yurakucho",
+  "date": "Dec 27",
+  "time": "Around 6:30 PM",
+  "kind": "Restaurant table",
+  "note": "Reserve if keeping the self-pour highball and lamb dinner. Confirm the year-end schedule before booking.",
+  "booking": "https://ramuchan.jp/yurakucho/",
+  "bookingLabel": "Official store & reservation"
+ },
+ {
+  "group": "action",
+  "name": "Woodworks Kawagoe — chopstick workshop",
+  "date": "Dec 27",
+  "time": "Optional",
+  "kind": "Workshop",
+  "note": "Book only if you want the guided workshop. The listed Sunday booking slot is 10:30–11:00 AM; the itinerary currently has 11:30 as a placeholder. Confirm the holiday opening first.",
+  "booking": "https://reserva.be/karakimokkou0143/reserve?mode=service_staff&search_evt_no=91eJwzMbEwNTYGAARaATw",
+  "bookingLabel": "Workshop booking"
+ },
+ {
+  "group": "action",
+  "name": "Tsukiji Hongwanji Café Tsumugi",
+  "date": "Optional breakfast",
+  "time": "8:00–10:30 AM",
+  "kind": "Breakfast table",
+  "note": "Saved breakfast option. The café accepts reservations during its breakfast window.",
+  "booking": "https://yoyaku.toreta.in/wacafetsumugi/#/",
+  "bookingLabel": "Official breakfast booking"
+ },
+ {
+  "group": "action",
+  "name": "Tokyo Yakiniku Inoue Ginza",
+  "date": "Dec 29 option",
+  "time": "Dinner",
+  "kind": "Restaurant table",
+  "note": "Reserve if you choose this saved-list dinner option.",
+  "booking": "https://www.tablecheck.com/en/shops/yakinikuinoue-ginza/reserve",
+  "bookingLabel": "TableCheck"
+ },
+ {
+  "group": "action",
+  "name": "teamLab Borderless",
+  "date": "Dec 29 option",
+  "time": "Evening",
+  "kind": "Timed entry ticket",
+  "note": "Buy dated, timed tickets if you choose it; tickets can sell out and are not sold at the venue.",
+  "booking": "https://www.teamlab.art/e/tokyo/",
+  "bookingLabel": "Official tickets"
+ },
+ {
+  "group": "action",
+  "name": "Tokyo City View — Roppongi Hills",
+  "date": "Dec 29 option",
+  "time": "Evening",
+  "kind": "Timed entry ticket",
+  "note": "Advance timed tickets are recommended. Same-day entry depends on remaining slots.",
+  "booking": "https://art-view.roppongihills.com/en/info/",
+  "bookingLabel": "Tickets & hours"
+ },
+ {
+  "group": "action",
+  "name": "Ginza Music Bar",
+  "date": "Dec 29 option",
+  "time": "After 7:00 PM",
+  "kind": "Bar reservation",
+  "note": "Saved listening-bar option. Contact the venue if you want a reservation; a request is not confirmed until they reply.",
+  "booking": "https://ginzamusicbar.com/contact",
+  "bookingLabel": "Official contact form"
+ },
+ {
+  "group": "action",
+  "name": "BAR CROSSING",
+  "date": "Dec 26 option",
+  "time": "Around 8:30 PM",
+  "kind": "Bar table",
+  "note": "Saturday Shinjuku option. Reservations are available; book if you want to secure a table.",
+  "booking": "https://www.tablecheck.com/en/bar-crossing",
+  "bookingLabel": "TableCheck"
+ },
+ {
+  "group": "action",
+  "name": "Narukiyo",
+  "date": "Dec 29 option",
+  "time": "Dinner",
+  "kind": "Restaurant table",
+  "note": "Shibuya dinner option. Reservations are available; check holiday hours if choosing it.",
+  "booking": "https://tabelog.com/en/tokyo/A1303/A130301/13022319/",
+  "bookingLabel": "Restaurant details"
+ },
+ {
+  "group": "action",
+  "name": "Yakiniku Jambo Hanare",
+  "date": "Unscheduled saved option",
+  "time": "Dinner",
+  "kind": "Restaurant table",
+  "note": "Saved Tokyo Food option. The restaurant takes online reservations; book by the day before for some courses.",
+  "booking": "https://www.tablecheck.com/en/shops/yakiniku-jambo-hanare/reserve",
+  "bookingLabel": "TableCheck"
+ },
+ {
+  "group": "check",
+  "name": "SHIBUYA SKY",
+  "date": "Dec 31 — tentative",
+  "time": "If selected",
+  "kind": "Timed entry ticket",
+  "note": "Only if you choose this New Year’s Eve option. Adult tickets go on sale up to two weeks ahead and can sell out online; check again around Dec 17.",
+  "booking": "https://www.shibuya-scramble-square.com/sky/ticket/",
+  "bookingLabel": "Official tickets"
+ },
+ {
+  "group": "check",
+  "name": "Zojoji New Year’s Eve bell ringing",
+  "date": "Dec 31 — tentative",
+  "time": "9:45–11:00 PM",
+  "kind": "Limited participation ticket",
+  "note": "Only needed if you want to ring the bell. Tickets were distributed at the temple office starting Dec 1; check whether any remain. A temple visit alone does not need this ticket.",
+  "booking": "https://www.zojoji.or.jp/event/ev_hatsumoude.html",
+  "bookingLabel": "Official event details"
+ },
+ {
+  "group": "check",
+  "name": "New Year’s Eve dinner",
+  "date": "Dec 31 — tentative",
+  "time": "Evening",
+  "kind": "Choose a restaurant",
+  "note": "The itinerary has no restaurant selected. Pick a place with confirmed holiday hours, then reserve if it takes bookings.",
+  "map": "Ginza or Yurakucho restaurants Tokyo"
+ },
+ {
+  "group": "check",
+  "name": "New Year’s Day dinner",
+  "date": "Jan 1 — tentative",
+  "time": "Evening",
+  "kind": "Choose a restaurant",
+  "note": "The itinerary has no restaurant selected. Check holiday opening and book once you decide where to eat.",
+  "map": "Ginza restaurants Tokyo"
+ }
+];
 const keyName = name => name.normalize("NFKC").trim().toLowerCase();
 const todayDate = (date, options) => new Intl.DateTimeFormat("en-US", {
   timeZone:"UTC", ...options
@@ -220,6 +423,27 @@ function renderTimeline() {
   }).join("") || '<p class="empty">No stops yet. Add a saved place or create your own.</p>';
   $("timeline").innerHTML = breakfastPanel(date,items) + stops;
 }
+function renderReservations() {
+  const groups = [
+    ["booked","Already booked"],
+    ["action","Reserve or buy if you choose it"],
+    ["check","Decide or confirm"]
+  ];
+  $("reservation-list").innerHTML = groups.map(([key,title]) => {
+    const items = reservationItems.filter(item => item.group === key);
+    return `<section class="reservation-group" aria-labelledby="reservation-${key}">
+      <div class="reservation-heading"><h3 id="reservation-${key}">${escapeHTML(title)}</h3><span>${items.length}</span></div>
+      <div class="reservation-grid">${items.map(item => `<article class="reservation-card">
+        <div class="reservation-card-head"><span class="reservation-kind">${escapeHTML(item.kind)}</span><span class="reservation-date">${escapeHTML(item.date)}</span></div>
+        <h4>${escapeHTML(item.name)}</h4>
+        <p class="reservation-time">${escapeHTML(item.time)}</p>
+        <p>${escapeHTML(item.note)}</p>
+        <div class="reservation-actions">${item.booking ? anchor(item.booking,item.bookingLabel || "Booking / details") : ""}${item.map ? anchor(mapURL(item.map),"Maps") : ""}</div>
+      </article>`).join("")}</div>
+    </section>`;
+  }).join("");
+}
+
 function breakfastPanel(dayDate,items) {
   const choices = breakfastByDate[dayDate] ?? [];
   if (!choices.length) return "";
@@ -534,5 +758,16 @@ $("export").addEventListener("click", () => {
   download.click();
   setTimeout(() => URL.revokeObjectURL(url),2000);
   toast("Itinerary exported.");
+});
+$("page-tabs").addEventListener("click",event => {
+  const button = event.target.closest("[data-page]");
+  if (!button) return;
+  const reservationsPage = button.dataset.page === "reservations";
+  $("itinerary-view").hidden = reservationsPage;
+  $("reservations-view").hidden = !reservationsPage;
+  for (const tab of $("page-tabs").querySelectorAll("[data-page]")) {
+    tab.setAttribute("aria-current",String(tab === button));
+  }
+  if (reservationsPage) renderReservations();
 });
 updateDay();
