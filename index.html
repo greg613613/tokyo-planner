@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Plan nine winter days in Tokyo, Kawagoe and Yokohama.">
 <title>Tokyo Winter Planner</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=packing1">
 <script defer src="data.js"></script>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=packing1"></script>
 </head>
 <body>
 <header class="top">
@@ -21,6 +21,7 @@
   <nav id="page-tabs" class="view-tabs" aria-label="Planner pages">
     <button class="view-tab" type="button" data-page="itinerary" aria-current="true">Itinerary</button>
     <button class="view-tab" type="button" data-page="reservations" aria-current="false">Reservations</button>
+    <button class="view-tab" type="button" data-page="packing" aria-current="false">Packing</button>
   </nav>
   <section id="itinerary-view" class="page-view" aria-label="Itinerary">
   <nav id="days" aria-label="Trip dates" class="date-strip"></nav>
@@ -52,6 +53,26 @@
       <p>Confirmed items are separated from options to book only if you decide to do them. Check holiday hours before booking.</p>
     </div>
     <div id="reservation-list"></div>
+  </section>
+  <section id="packing-view" class="page-view" aria-labelledby="packing-title" hidden>
+    <div class="reservations-intro">
+      <p class="kicker">Dec 25 – Jan 2 · 9 days</p>
+      <h2 id="packing-title">Winter packing list</h2>
+      <p>Counts include what you wear on the flight and assume no laundry. Check off anything you’ve packed or can skip.</p>
+    </div>
+    <div class="packing-weather">
+      <div><strong>Tokyo in December &amp; January</strong>
+        <p>Average highs of 50–54°F (10–12°C) and lows of 34–39°F (1–4°C). Check the forecast before flying.</p>
+        <a href="https://www.data.jma.go.jp/stats/data/en/normal/normal.html" target="_blank" rel="noopener noreferrer">Japan Meteorological Agency averages</a>
+      </div>
+      <div><strong>What to wear on the day trips</strong>
+        <p>Wear layers you can shed on trains. Bring gloves for Kawagoe’s morning walk and a windproof coat for Yokohama’s pier, the Sumida River and late nights in Shinjuku.</p>
+      </div>
+    </div>
+    <div class="packing-summary"><strong id="packing-total" aria-live="polite"></strong>
+      <progress id="packing-progress" aria-label="Overall packing progress"></progress>
+    </div>
+    <div id="packing-lists"></div>
   </section>
   <footer><span>All times are Japan local time.</span><span id="save-state">Edits save in this browser.</span></footer>
 </main>

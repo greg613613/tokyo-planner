@@ -759,15 +759,107 @@ $("export").addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(url),2000);
   toast("Itinerary exported.");
 });
-$("page-tabs").addEventListener("click",event => {
-  const button = event.target.closest("[data-page]");
-  if (!button) return;
-  const reservationsPage = button.dataset.page === "reservations";
-  $("itinerary-view").hidden = reservationsPage;
-  $("reservations-view").hidden = !reservationsPage;
-  for (const tab of $("page-tabs").querySelectorAll("[data-page]")) {
-    tab.setAttribute("aria-current",String(tab === button));
+const personalPacking = {
+  passport: "Passport",
+  wallet: "Payment card, yen and transit card or mobile pass",
+  phone: "Phone, charging cable and Japan data plan",
+  care: "Daily medicines, glasses or contacts as needed",
+  toiletries: "Toothbrush, deodorant and personal toiletries",
+  coat: "1 warm, wind-resistant coat",
+  thermals: "2 thermal tops and 1 thermal bottom",
+  shirts: "5 everyday tops for layering",
+  knits: "2 sweaters or fleeces",
+  pants: "2 pairs of comfortable pants",
+  underwear: "9 pairs of underwear",
+  socks: "9 pairs of socks, including 2 warm pairs",
+  sleep: "1 set of sleepwear",
+  shoes: "Broken-in walking shoes with good grip",
+  accessories: "Gloves, scarf and a warm hat",
+  skin: "Lip balm, moisturizer and sunscreen"
+};
+
+const packingLists = {
+  him: {title: "For him", items: {
+    ...personalPacking,
+    dinner: "1 collared shirt or fine knit and tailored trousers for Dec 28 and 30",
+    dressShoes: "Comfortable dress shoes or ankle boots",
+    shave: "Shaving or grooming kit, if needed"
+  }},
+  her: {title: "For her", items: {
+    ...personalPacking,
+    dinner: "1 knit dress with warm tights or a blouse with tailored trousers for Dec 28 and 30",
+    dressShoes: "Walkable dress boots or flats",
+    bras: "2–3 bras or bralettes, if worn",
+    personal: "Hair care and period supplies as needed"
+  }},
+  shared: {title: "Shared essentials", items: {
+    travel: "Flight and hotel details saved offline on both phones",
+    tickets: "Restaurant confirmations and Skytree QR codes saved offline",
+    power: "Multiport charger and any plug adapters needed for Japan’s two flat pins",
+    battery: "Charged power bank in your carry-on",
+    cash: "Small yen bills and coin pouch for market stalls and shrines",
+    bag: "Small day bag for Tsukiji and Chinatown",
+    rain: "2 compact umbrellas or packable rain shells",
+    feet: "Blister patches and bandages for long walks",
+    hygiene: "Pocket tissues, hand towels and wipes",
+    warmth: "Hand warmers for Shiba Park and New Year’s Eve",
+    tote: "Foldable shopping tote for Ginza and Harajuku",
+    luggage: "Laundry bag and spare suitcase room for purchases"
+  }}
+};
+
+function renderPacking() {
+  const lists = $("packing-lists");
+  lists.innerHTML = Object.entries(packingLists).map(([person, list]) => {
+    const rows = Object.entries(list.items).map(([key, label]) => {
+      const id = person + "-" + key;
+      const checked = state.packing?.[id] ? "checked" : "";
+      return `<label><input type="checkbox" value="${id}" ${checked}><span>${escapeHTML(label)}</span></label>`;
+    });
+    return `<section class="packing-card">
+      <div class="reservation-heading"><h3>${list.title}</h3><span></span></div>
+      ${rows.join("")}
+    </section>`;
+  }).join("");
+  updatePackingProgress();
+}
+
+function updatePackingProgress() {
+  const lists = $("packing-lists");
+  for (const card of lists.children) {
+    const packed = card.querySelectorAll("input:checked").length;
+    card.querySelector(".reservation-heading span").textContent = packed + " / " + card.querySelectorAll("input").length;
   }
-  if (reservationsPage) renderReservations();
+  const total = lists.querySelectorAll("input").length;
+  const done = lists.querySelectorAll("input:checked").length;
+  $("packing-total").textContent = done + " of " + total + " checked";
+  $("packing-progress").max = total;
+  $("packing-progress").value = done;
+}
+
+$("packing-lists").addEventListener("change", event => {
+  const box = event.target;
+  state.packing ??= {};
+  state.packing[box.value] = box.checked;
+  updatePackingProgress();
+  save();
 });
+
+function showPlannerPage() {
+  const tabs = [...$("page-tabs").querySelectorAll("[data-page]")];
+  const active = tabs.find(tab => tab.dataset.page === location.hash.slice(1)) || tabs[0];
+  for (const tab of tabs) {
+    tab.setAttribute("aria-current", String(tab === active));
+    $(tab.dataset.page + "-view").hidden = tab !== active;
+  }
+  if (active.dataset.page === "reservations") renderReservations();
+  if (active.dataset.page === "packing") renderPacking();
+}
+
+$("page-tabs").addEventListener("click", event => {
+  const button = event.target.closest("[data-page]");
+  if (button) location.hash = button.dataset.page;
+});
+window.addEventListener("hashchange", showPlannerPage);
 updateDay();
+showPlannerPage();
